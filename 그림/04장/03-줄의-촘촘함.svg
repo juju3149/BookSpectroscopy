@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 480" width="900" height="480" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">줄의 촘촘함과 각도</title><desc id="d">1밀리미터에 1000줄인 격자는 27도에서 41도로, CD는 16도에서 24도로 색을 벌리고 머리카락 격자는 거의 벌리지 못한다</desc>
+<rect width="900" height="480" rx="14" fill="#ffffff"/>
+<text x="450" y="42" font-size="24" fill="#22313f" text-anchor="middle" font-weight="700">줄이 촘촘할수록 넓게 벌어진다</text>
+<rect x="30" y="66" width="270" height="330" rx="12" fill="#f4f7f9"/>
+<text x="165" y="96" font-size="18" fill="#22313f" text-anchor="middle" font-weight="700">실험실 격자</text>
+<text x="165" y="121" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">1mm에 1,000줄</text>
+<rect x="55" y="302" width="8" height="56" fill="#51606e"/>
+<line x1="40.0" y1="330.0" x2="57.0" y2="330.0" stroke="#c9a227" stroke-width="3"/><polygon points="52.4,330.0 38.4,334.6 38.4,325.4" fill="#c9a227"/>
+<line x1="60.0" y1="330.0" x2="275.0" y2="330.0" stroke="#aab5bf" stroke-width="1.5" stroke-dasharray="5 5"/>
+<line x1="60.0" y1="330.0" x2="243.1" y2="237.8" stroke="#2f7fd6" stroke-width="3"/>
+<text x="247.071" y="231.75" font-size="15" fill="#2f7fd6" text-anchor="start" font-weight="700">27°</text>
+<line x1="60.0" y1="330.0" x2="231.2" y2="217.2" stroke="#2e9e4f" stroke-width="3"/>
+<text x="235.209" y="211.25" font-size="15" fill="#2e9e4f" text-anchor="start" font-weight="700">33°</text>
+<line x1="60.0" y1="330.0" x2="215.8" y2="196.8" stroke="#d7263d" stroke-width="3"/>
+<text x="219.787" y="190.75" font-size="15" fill="#d7263d" text-anchor="start" font-weight="700">41°</text>
+<rect x="315" y="66" width="270" height="330" rx="12" fill="#f4f7f9"/>
+<text x="450" y="96" font-size="18" fill="#22313f" text-anchor="middle" font-weight="700">CD</text>
+<text x="450" y="121" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">1mm에 625줄</text>
+<rect x="340" y="302" width="8" height="56" fill="#51606e"/>
+<line x1="325.0" y1="330.0" x2="342.0" y2="330.0" stroke="#c9a227" stroke-width="3"/><polygon points="337.4,330.0 323.4,334.6 323.4,325.4" fill="#c9a227"/>
+<line x1="345.0" y1="330.0" x2="560.0" y2="330.0" stroke="#aab5bf" stroke-width="1.5" stroke-dasharray="5 5"/>
+<line x1="345.0" y1="330.0" x2="541.7" y2="272.3" stroke="#2f7fd6" stroke-width="3"/>
+<text x="545.725" y="275.344" font-size="15" fill="#2f7fd6" text-anchor="start" font-weight="700">16°</text>
+<line x1="345.0" y1="330.0" x2="537.5" y2="259.5" stroke="#2e9e4f" stroke-width="3"/>
+<text x="541.508" y="253.531" font-size="15" fill="#2e9e4f" text-anchor="start" font-weight="700">20°</text>
+<line x1="345.0" y1="330.0" x2="532.3" y2="246.7" stroke="#d7263d" stroke-width="3"/>
+<text x="536.321" y="231.719" font-size="15" fill="#d7263d" text-anchor="start" font-weight="700">24°</text>
+<rect x="600" y="66" width="270" height="330" rx="12" fill="#f4f7f9"/>
+<text x="735" y="96" font-size="18" fill="#22313f" text-anchor="middle" font-weight="700">머리카락 격자, 1786년</text>
+<text x="735" y="121" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">1인치에 106올</text>
+<rect x="625" y="302" width="8" height="56" fill="#51606e"/>
+<line x1="610.0" y1="330.0" x2="627.0" y2="330.0" stroke="#c9a227" stroke-width="3"/><polygon points="622.4,330.0 608.4,334.6 608.4,325.4" fill="#c9a227"/>
+<line x1="630.0" y1="330.0" x2="845.0" y2="330.0" stroke="#aab5bf" stroke-width="1.5" stroke-dasharray="5 5"/>
+<line x1="630.0" y1="330.0" x2="835.0" y2="329.6" stroke="#2f7fd6" stroke-width="3"/>
+<line x1="630.0" y1="330.0" x2="835.0" y2="329.5" stroke="#2e9e4f" stroke-width="3"/>
+<line x1="630.0" y1="330.0" x2="835.0" y2="329.4" stroke="#d7263d" stroke-width="3"/>
+<text x="740" y="270" font-size="16" fill="#22313f" text-anchor="middle" font-weight="700">0.11도, 0.13도, 0.16도</text>
+<text x="740" y="294" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">거의 벌어지지 않는다</text>
+<text x="450" y="430" font-size="16" fill="#22313f" text-anchor="middle" font-weight="400">파랑 450nm, 초록 550nm, 빨강 650nm가 꺾이는 각도. 프리즘과 반대로 빨강이 가장 크게 꺾인다.</text>
+<text x="450" y="460" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">줄 간격 × sin(각도) = 파장. 이 식으로 직접 계산해 각도 그대로 그렸다.</text>
+</svg>
