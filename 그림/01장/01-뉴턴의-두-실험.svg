@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 565" width="900" height="565" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">뉴턴의 두 실험</title><desc id="d">프리즘 하나는 햇빛을 색으로 가르고, 그중 초록만 골라 두 번째 프리즘에 넣으면 초록인 채로 꺾인다</desc>
+<rect width="900" height="565" rx="14" fill="#ffffff"/>
+<text x="450" y="40" font-size="24" fill="#22313f" text-anchor="middle" font-weight="700">프리즘은 색을 만든 것이 아니라 갈라 놓았다</text>
+<rect x="25" y="62" width="850" height="215" rx="12" fill="#f7f9fb"/>
+<text x="45" y="92" font-size="17" fill="#22313f" text-anchor="start" font-weight="700">실험 1. 햇빛을 프리즘 하나에 통과시킨다</text>
+<rect x="70" y="110" width="12" height="58" fill="#51606e"/><rect x="70" y="180" width="12" height="78" fill="#51606e"/>
+<text x="100" y="268" font-size="15" fill="#51606e" text-anchor="start" font-weight="400">덧문의 구멍</text>
+<line x1="30.0" y1="174.0" x2="262.0" y2="174.0" stroke="#c9a227" stroke-width="6"/><polygon points="178.2,174.0 164.2,178.6 164.2,169.4" fill="#c9a227"/>
+<text x="150" y="160" font-size="16" fill="#22313f" text-anchor="middle" font-weight="400">햇빛</text>
+<polygon points="290,128.0 240.0,214.6 340.0,214.6" fill="#dcedf8" stroke="#5b87a6" stroke-width="2.5"/>
+<path d="M318.0 178.0 L720.0 150.0 L720.0 167.0" fill="#d7263d" stroke="none" stroke-width="0" opacity="0.75"/>
+<path d="M318.0 179.5 L720.0 167.0 L720.0 184.0" fill="#f08a24" stroke="none" stroke-width="0" opacity="0.75"/>
+<path d="M318.0 181.0 L720.0 184.0 L720.0 201.0" fill="#e8c21c" stroke="none" stroke-width="0" opacity="0.75"/>
+<path d="M318.0 182.5 L720.0 201.0 L720.0 218.0" fill="#2e9e4f" stroke="none" stroke-width="0" opacity="0.75"/>
+<path d="M318.0 184.0 L720.0 218.0 L720.0 235.0" fill="#2f7fd6" stroke="none" stroke-width="0" opacity="0.75"/>
+<path d="M318.0 185.5 L720.0 235.0 L720.0 252.0" fill="#6a3fb5" stroke="none" stroke-width="0" opacity="0.75"/>
+<rect x="720" y="105" width="10" height="160" fill="#51606e"/>
+<text x="745" y="158" font-size="16" fill="#b01f33" text-anchor="start" font-weight="400">빨강: 덜 꺾임</text>
+<text x="745" y="250" font-size="16" fill="#5a33a0" text-anchor="start" font-weight="400">보라: 더 꺾임</text>
+<text x="745" y="205" font-size="16" fill="#22313f" text-anchor="start" font-weight="700">길쭉한 빛띠</text>
+<text x="290" y="250" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">프리즘</text>
+<rect x="25" y="295" width="850" height="225" rx="12" fill="#f7f9fb"/>
+<text x="45" y="325" font-size="17" fill="#22313f" text-anchor="start" font-weight="700">실험 2. 갈라진 빛에서 한 색만 골라 다시 통과시킨다</text>
+<line x1="30.0" y1="405.0" x2="150.0" y2="405.0" stroke="#c9a227" stroke-width="6"/><polygon points="99.0,405.0 85.0,409.6 85.0,400.4" fill="#c9a227"/>
+<polygon points="180,364.2 135.0,442.2 225.0,442.2" fill="#dcedf8" stroke="#5b87a6" stroke-width="2.5"/>
+<path d="M205.0 409.0 L390.0 385.0 L390.0 398.0" fill="#d7263d" stroke="none" stroke-width="0" opacity="0.75"/>
+<path d="M205.0 410.2 L390.0 398.0 L390.0 411.0" fill="#f08a24" stroke="none" stroke-width="0" opacity="0.75"/>
+<path d="M205.0 411.4 L390.0 411.0 L390.0 424.0" fill="#e8c21c" stroke="none" stroke-width="0" opacity="0.75"/>
+<path d="M205.0 412.6 L390.0 424.0 L390.0 437.0" fill="#2e9e4f" stroke="none" stroke-width="0" opacity="0.75"/>
+<path d="M205.0 413.8 L390.0 437.0 L390.0 450.0" fill="#2f7fd6" stroke="none" stroke-width="0" opacity="0.75"/>
+<path d="M205.0 415.0 L390.0 450.0 L390.0 463.0" fill="#6a3fb5" stroke="none" stroke-width="0" opacity="0.75"/>
+<rect x="390" y="350" width="10" height="74.5" fill="#51606e"/><rect x="390" y="436.5" width="10" height="53.5" fill="#51606e"/>
+<line x1="400.0" y1="430.5" x2="560.0" y2="430.5" stroke="#2e9e4f" stroke-width="5"/><polygon points="489.0,430.5 475.0,435.1 475.0,425.9" fill="#2e9e4f"/>
+<polygon points="590,388.7 545.0,466.7 635.0,466.7" fill="#dcedf8" stroke="#5b87a6" stroke-width="2.5"/>
+<line x1="615.0" y1="432.5" x2="735.0" y2="454.5" stroke="#2e9e4f" stroke-width="5"/><polygon points="683.9,445.1 669.3,447.1 670.9,438.1" fill="#2e9e4f"/>
+<rect x="735" y="360" width="10" height="135" fill="#51606e"/>
+<text x="395" y="512" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">구멍 뚫린 판</text>
+<text x="590" y="498" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">두 번째 프리즘</text>
+<text x="760" y="428" font-size="16" fill="#22313f" text-anchor="start" font-weight="700">초록은</text>
+<text x="760" y="451" font-size="16" fill="#22313f" text-anchor="start" font-weight="700">초록인 채로</text>
+<text x="760" y="474" font-size="15" fill="#51606e" text-anchor="start" font-weight="400">한 번 더 꺾임</text>
+<text x="450" y="548" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">꺾이는 각도는 과장해서 그렸고, 색 경계는 실제로는 뚜렷하지 않다.</text>
+</svg>

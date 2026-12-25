@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 508" width="900" height="508" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">파장에 따른 물의 굴절률</title><desc id="d">빨강 1.331부터 보라 1.342까지 파장이 짧아질수록 물의 굴절률이 커지는 그래프</desc>
+<rect width="900" height="508" rx="14" fill="#ffffff"/>
+<text x="450" y="40" font-size="24" fill="#22313f" text-anchor="middle" font-weight="700">파장이 짧을수록 물속에서 더 꺾인다</text>
+<line x1="130.0" y1="380.0" x2="830.0" y2="380.0" stroke="#dfe5ea" stroke-width="1.5"/>
+<text x="118" y="385" font-size="15" fill="#51606e" text-anchor="end" font-weight="400">1.330</text>
+<line x1="130.0" y1="300.0" x2="830.0" y2="300.0" stroke="#dfe5ea" stroke-width="1.5"/>
+<text x="118" y="305" font-size="15" fill="#51606e" text-anchor="end" font-weight="400">1.334</text>
+<line x1="130.0" y1="220.0" x2="830.0" y2="220.0" stroke="#dfe5ea" stroke-width="1.5"/>
+<text x="118" y="225" font-size="15" fill="#51606e" text-anchor="end" font-weight="400">1.338</text>
+<line x1="130.0" y1="140.0" x2="830.0" y2="140.0" stroke="#dfe5ea" stroke-width="1.5"/>
+<text x="118" y="145" font-size="15" fill="#51606e" text-anchor="end" font-weight="400">1.342</text>
+<line x1="130.0" y1="400.0" x2="830.0" y2="400.0" stroke="#22313f" stroke-width="2"/>
+<line x1="130.0" y1="85.0" x2="130.0" y2="400.0" stroke="#22313f" stroke-width="2"/>
+<line x1="154.1" y1="400.0" x2="154.1" y2="407.0" stroke="#22313f" stroke-width="2"/>
+<text x="154.138" y="427" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">400</text>
+<line x1="274.8" y1="400.0" x2="274.8" y2="407.0" stroke="#22313f" stroke-width="2"/>
+<text x="274.828" y="427" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">450</text>
+<line x1="395.5" y1="400.0" x2="395.5" y2="407.0" stroke="#22313f" stroke-width="2"/>
+<text x="395.517" y="427" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">500</text>
+<line x1="516.2" y1="400.0" x2="516.2" y2="407.0" stroke="#22313f" stroke-width="2"/>
+<text x="516.207" y="427" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">550</text>
+<line x1="636.9" y1="400.0" x2="636.9" y2="407.0" stroke="#22313f" stroke-width="2"/>
+<text x="636.897" y="427" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">600</text>
+<line x1="757.6" y1="400.0" x2="757.6" y2="407.0" stroke="#22313f" stroke-width="2"/>
+<text x="757.586" y="427" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">650</text>
+<text x="480" y="455" font-size="16" fill="#22313f" text-anchor="middle" font-weight="400">빛의 파장 (nm, 나노미터)</text>
+<text x="135" y="76" font-size="16" fill="#22313f" text-anchor="start" font-weight="400">물의 굴절률 (클수록 더 꺾임)</text>
+<path d="M781.7 360.0 L661.0 340.0 L588.6 320.0 L516.2 280.0 L323.1 220.0 L178.3 140.0" fill="none" stroke="#9aa8b4" stroke-width="3" opacity="1"/>
+<circle cx="781.7" cy="360.0" r="9" fill="#d7263d" stroke="#fff" stroke-width="2"/>
+<text x="795.724" y="346" font-size="16" fill="#22313f" text-anchor="start" font-weight="700">빨강 1.331</text>
+<circle cx="661.0" cy="340.0" r="9" fill="#f08a24" stroke="#fff" stroke-width="2"/>
+<text x="675.034" y="326" font-size="16" fill="#22313f" text-anchor="start" font-weight="700">주황 1.332</text>
+<circle cx="588.6" cy="320.0" r="9" fill="#c9a200" stroke="#fff" stroke-width="2"/>
+<text x="602.621" y="306" font-size="16" fill="#22313f" text-anchor="start" font-weight="700">노랑 1.333</text>
+<circle cx="516.2" cy="280.0" r="9" fill="#2e9e4f" stroke="#fff" stroke-width="2"/>
+<text x="530.207" y="266" font-size="16" fill="#22313f" text-anchor="start" font-weight="700">초록 1.335</text>
+<circle cx="323.1" cy="220.0" r="9" fill="#2f7fd6" stroke="#fff" stroke-width="2"/>
+<text x="337.103" y="206" font-size="16" fill="#22313f" text-anchor="start" font-weight="700">파랑 1.338</text>
+<circle cx="178.3" cy="140.0" r="9" fill="#6a3fb5" stroke="#fff" stroke-width="2"/>
+<text x="192.276" y="126" font-size="16" fill="#22313f" text-anchor="start" font-weight="700">보라 1.342</text>
+<text x="450" y="488" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">가장 큰 값과 가장 작은 값의 차이는 1%도 되지 않는다. 세로축은 0에서 시작하지 않는다.</text>
+</svg>

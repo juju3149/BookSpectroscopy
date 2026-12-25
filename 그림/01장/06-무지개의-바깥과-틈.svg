@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 488" width="900" height="488" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">무지개의 바깥과 틈</title><desc id="d">보이는 빛의 띠 양옆에 자외선과 적외선이 있고, 띠 안에는 프라운호퍼가 A부터 H까지 이름 붙인 검은 줄이 있다</desc>
+<rect width="900" height="488" rx="14" fill="#ffffff"/>
+<text x="450" y="40" font-size="24" fill="#22313f" text-anchor="middle" font-weight="700">무지개의 바깥과 틈</text>
+<defs><linearGradient id="g" x1="0" x2="1" y1="0" y2="0"><stop offset="0.000" stop-color="#3b1a66"/><stop offset="0.079" stop-color="#5a2fb0"/><stop offset="0.158" stop-color="#3f3fd0"/><stop offset="0.237" stop-color="#2f7fe0"/><stop offset="0.303" stop-color="#22b5b5"/><stop offset="0.368" stop-color="#2eae4a"/><stop offset="0.447" stop-color="#7cc433"/><stop offset="0.513" stop-color="#e8d021"/><stop offset="0.579" stop-color="#f29a1f"/><stop offset="0.658" stop-color="#e4502a"/><stop offset="0.763" stop-color="#cf2032"/><stop offset="0.895" stop-color="#8d1420"/><stop offset="1.000" stop-color="#4d0b12"/></linearGradient></defs>
+<rect x="100" y="150" width="93.3" height="110" fill="#ece8f5"/>
+<rect x="193.3" y="150" width="443.3" height="110" fill="url(#g)"/>
+<rect x="636.7" y="150" width="163.3" height="110" fill="#fbe9e4"/>
+<line x1="636.0" y1="150.0" x2="636.0" y2="260.0" stroke="#0b0b0b" stroke-width="2.5"/>
+<text x="635.967" y="140" font-size="17" fill="#22313f" text-anchor="middle" font-weight="700">A</text>
+<line x1="551.2" y1="150.0" x2="551.2" y2="260.0" stroke="#0b0b0b" stroke-width="2.5"/>
+<text x="551.15" y="140" font-size="17" fill="#22313f" text-anchor="middle" font-weight="700">B</text>
+<line x1="515.7" y1="150.0" x2="515.7" y2="260.0" stroke="#0b0b0b" stroke-width="2.5"/>
+<text x="515.683" y="140" font-size="17" fill="#22313f" text-anchor="middle" font-weight="700">C</text>
+<line x1="437.5" y1="150.0" x2="437.5" y2="260.0" stroke="#0b0b0b" stroke-width="2.5"/>
+<text x="437.517" y="140" font-size="17" fill="#22313f" text-anchor="middle" font-weight="700">D</text>
+<line x1="364.8" y1="150.0" x2="364.8" y2="260.0" stroke="#0b0b0b" stroke-width="2.5"/>
+<text x="364.833" y="140" font-size="17" fill="#22313f" text-anchor="middle" font-weight="700">E</text>
+<line x1="317.1" y1="150.0" x2="317.1" y2="260.0" stroke="#0b0b0b" stroke-width="2.5"/>
+<text x="317.117" y="140" font-size="17" fill="#22313f" text-anchor="middle" font-weight="700">F</text>
+<line x1="252.6" y1="150.0" x2="252.6" y2="260.0" stroke="#0b0b0b" stroke-width="2.5"/>
+<text x="252.6" y="140" font-size="17" fill="#22313f" text-anchor="middle" font-weight="700">G</text>
+<line x1="212.9" y1="150.0" x2="212.9" y2="260.0" stroke="#0b0b0b" stroke-width="2.5"/>
+<text x="212.933" y="140" font-size="17" fill="#22313f" text-anchor="middle" font-weight="700">H</text>
+<text x="146.667" y="200" font-size="17" fill="#5a33a0" text-anchor="middle" font-weight="700">자외선</text>
+<text x="146.667" y="225" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">1801 리터</text>
+<text x="718.333" y="200" font-size="17" fill="#b01f33" text-anchor="middle" font-weight="700">적외선</text>
+<text x="718.333" y="225" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">1800 허셜</text>
+<line x1="216.7" y1="260.0" x2="216.7" y2="268.0" stroke="#22313f" stroke-width="2"/>
+<text x="216.667" y="288" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">400</text>
+<line x1="333.3" y1="260.0" x2="333.3" y2="268.0" stroke="#22313f" stroke-width="2"/>
+<text x="333.333" y="288" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">500</text>
+<line x1="450.0" y1="260.0" x2="450.0" y2="268.0" stroke="#22313f" stroke-width="2"/>
+<text x="450" y="288" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">600</text>
+<line x1="566.7" y1="260.0" x2="566.7" y2="268.0" stroke="#22313f" stroke-width="2"/>
+<text x="566.667" y="288" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">700</text>
+<text x="450" y="314" font-size="16" fill="#22313f" text-anchor="middle" font-weight="400">빛의 파장 (nm)</text>
+<text x="450" y="92" font-size="16" fill="#22313f" text-anchor="middle" font-weight="400">검은 줄 A부터 H: 프라운호퍼가 이름 붙인, 햇빛에서 빠진 빛</text>
+<rect x="30" y="336" width="203" height="104" rx="10" fill="#f4f7f9"/>
+<text x="131" y="363" font-size="17" fill="#22313f" text-anchor="middle" font-weight="700">A, B</text>
+<text x="131" y="391" font-size="16" fill="#22313f" text-anchor="middle" font-weight="400">지구 공기의 산소</text>
+<text x="131" y="418" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">오는 길에 걸러졌다</text>
+<rect x="243" y="336" width="203" height="104" rx="10" fill="#f4f7f9"/>
+<text x="344" y="363" font-size="17" fill="#22313f" text-anchor="middle" font-weight="700">C, F</text>
+<text x="344" y="391" font-size="16" fill="#22313f" text-anchor="middle" font-weight="400">태양의 수소</text>
+<text x="344" y="418" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">6장, 19장에서 다시</text>
+<rect x="456" y="336" width="203" height="104" rx="10" fill="#f4f7f9"/>
+<text x="557" y="363" font-size="17" fill="#22313f" text-anchor="middle" font-weight="700">D</text>
+<text x="557" y="391" font-size="16" fill="#22313f" text-anchor="middle" font-weight="400">태양의 나트륨</text>
+<text x="557" y="418" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">노란빛이 빠진 자리</text>
+<rect x="669" y="336" width="203" height="104" rx="10" fill="#f4f7f9"/>
+<text x="770" y="363" font-size="17" fill="#22313f" text-anchor="middle" font-weight="700">E / G / H</text>
+<text x="770" y="391" font-size="16" fill="#22313f" text-anchor="middle" font-weight="400">철 / 철 / 칼슘</text>
+<text x="770" y="418" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">태양에 있는 원소의 자취</text>
+<text x="450" y="468" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">검은 줄의 자리는 실제 값, 줄의 굵기와 색은 알아보기 쉽게 그린 것이다. 실제 줄은 수백 개가 넘는다.</text>
+</svg>

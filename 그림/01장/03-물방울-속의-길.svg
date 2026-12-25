@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 580" width="900" height="580" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">물방울 속에서 빛이 지나는 길</title><desc id="d">햇빛이 물방울에 들어가며 꺾이고 뒷면에서 되비치고 나오며 다시 꺾여 빨강은 약 42도, 보라는 약 41도로 나온다</desc>
+<rect width="900" height="580" rx="14" fill="#ffffff"/>
+<text x="450" y="40" font-size="24" fill="#22313f" text-anchor="middle" font-weight="700">물방울 한 알 속에서 빛이 지나는 길</text>
+<circle cx="540" cy="225" r="140" fill="#e6f3fb" stroke="#5b87a6" stroke-width="3"/>
+<line x1="68.7" y1="104.5" x2="468.7" y2="104.5" stroke="#c9a227" stroke-width="6"/>
+<polygon points="343.0,104.5 322.8,111.1 322.8,97.9" fill="#c9a227"/>
+<path d="M468.7 104.5 L670.5 174.4 L568.6 362.1 L409.7 506.9" fill="none" stroke="#d7263d" stroke-width="3.5" opacity="1"/>
+<polygon points="462.0,459.3 470.8,443.7 478.3,451.9" fill="#d7263d"/>
+<path d="M468.7 104.5 L671.2 176.2 L564.8 362.8 L402.0 503.2" fill="none" stroke="#6a3fb5" stroke-width="3.5" opacity="1"/>
+<polygon points="455.5,457.0 464.8,441.7 472.1,450.1" fill="#6a3fb5"/>
+<text x="170" y="90.488" font-size="17" fill="#22313f" text-anchor="middle" font-weight="700">햇빛</text>
+<text x="406.748" y="134.488" font-size="16" fill="#22313f" text-anchor="end" font-weight="700">① 들어가며 꺾인다</text>
+<text x="694" y="168.407" font-size="16" fill="#22313f" text-anchor="start" font-weight="700">② 뒷면에서</text>
+<text x="694" y="191.407" font-size="16" fill="#22313f" text-anchor="start" font-weight="700">되비친다</text>
+<text x="588.572" y="400.053" font-size="16" fill="#22313f" text-anchor="start" font-weight="700">③ 나오며 또 꺾인다</text>
+<text x="435.727" y="508.944" font-size="17" fill="#b01f33" text-anchor="start" font-weight="700">빨강 약 42도</text>
+<text x="387.963" y="495.225" font-size="17" fill="#5a33a0" text-anchor="end" font-weight="700">보라 약 41도</text>
+<text x="450" y="560" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">각도는 햇빛이 온 방향으로 되돌아가는 정도다. 굴절률 1.331(빨강)과 1.342(보라)로 길을 직접 계산했다.</text>
+</svg>
