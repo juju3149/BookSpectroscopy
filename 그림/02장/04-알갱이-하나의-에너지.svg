@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 518" width="900" height="518" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">빛 알갱이 하나의 에너지</title><desc id="d">적외선 0.1전자볼트부터 자외선B 4.1전자볼트까지 파장이 짧을수록 커지고, 나트륨의 문턱 2.46을 넘는 것은 파랑부터다</desc>
+<rect width="900" height="518" rx="14" fill="#ffffff"/>
+<text x="450" y="40" font-size="24" fill="#22313f" text-anchor="middle" font-weight="700">많이 보내도 안 되는 일, 하나로도 되는 일</text>
+<line x1="150.0" y1="390.0" x2="860.0" y2="390.0" stroke="#22313f" stroke-width="2"/>
+<line x1="150.0" y1="90.0" x2="150.0" y2="390.0" stroke="#22313f" stroke-width="2"/>
+<text x="138" y="395" font-size="15" fill="#51606e" text-anchor="end" font-weight="400">0</text>
+<text x="138" y="333" font-size="15" fill="#51606e" text-anchor="end" font-weight="400">1</text>
+<line x1="150.0" y1="328.0" x2="860.0" y2="328.0" stroke="#e3e8ec" stroke-width="1.5"/>
+<text x="138" y="271" font-size="15" fill="#51606e" text-anchor="end" font-weight="400">2</text>
+<line x1="150.0" y1="266.0" x2="860.0" y2="266.0" stroke="#e3e8ec" stroke-width="1.5"/>
+<text x="138" y="209" font-size="15" fill="#51606e" text-anchor="end" font-weight="400">3</text>
+<line x1="150.0" y1="204.0" x2="860.0" y2="204.0" stroke="#e3e8ec" stroke-width="1.5"/>
+<text x="138" y="147" font-size="15" fill="#51606e" text-anchor="end" font-weight="400">4</text>
+<line x1="150.0" y1="142.0" x2="860.0" y2="142.0" stroke="#e3e8ec" stroke-width="1.5"/>
+<text x="155" y="78" font-size="16" fill="#22313f" text-anchor="start" font-weight="400">알갱이 하나의 에너지 (eV, 전자볼트)</text>
+<rect x="170" y="382.3" width="58" height="7.7" fill="#e59a86"/>
+<text x="199" y="374.313" font-size="16" fill="#22313f" text-anchor="middle" font-weight="700">0.1</text>
+<text x="199" y="413" font-size="15" fill="#22313f" text-anchor="middle" font-weight="400">적외선</text>
+<text x="199" y="434" font-size="14" fill="#51606e" text-anchor="middle" font-weight="400">10μm</text>
+<rect x="256" y="308.2" width="58" height="81.8" fill="#c96a55"/>
+<text x="285" y="300.223" font-size="16" fill="#22313f" text-anchor="middle" font-weight="700">1.3</text>
+<text x="285" y="413" font-size="15" fill="#22313f" text-anchor="middle" font-weight="400">리모컨</text>
+<text x="285" y="434" font-size="14" fill="#51606e" text-anchor="middle" font-weight="400">940nm</text>
+<rect x="342" y="273.5" width="58" height="116.5" fill="#d7263d"/>
+<text x="371" y="265.53" font-size="16" fill="#22313f" text-anchor="middle" font-weight="700">1.9</text>
+<text x="371" y="413" font-size="15" fill="#22313f" text-anchor="middle" font-weight="400">빨강</text>
+<text x="371" y="434" font-size="14" fill="#51606e" text-anchor="middle" font-weight="400">660nm</text>
+<rect x="428" y="250.2" width="58" height="139.8" fill="#2e9e4f"/>
+<text x="457" y="272.236" font-size="16" fill="#ffffff" text-anchor="middle" font-weight="700">2.3</text>
+<text x="457" y="413" font-size="15" fill="#22313f" text-anchor="middle" font-weight="400">초록</text>
+<text x="457" y="434" font-size="14" fill="#51606e" text-anchor="middle" font-weight="400">550nm</text>
+<rect x="514" y="226.4" width="58" height="163.6" fill="#2f7fd6"/>
+<text x="543" y="218.447" font-size="16" fill="#22313f" text-anchor="middle" font-weight="700">2.6</text>
+<text x="543" y="413" font-size="15" fill="#22313f" text-anchor="middle" font-weight="400">파랑</text>
+<text x="543" y="434" font-size="14" fill="#51606e" text-anchor="middle" font-weight="400">470nm</text>
+<rect x="600" y="202.5" width="58" height="187.5" fill="#6a3fb5"/>
+<text x="629" y="194.512" font-size="16" fill="#22313f" text-anchor="middle" font-weight="700">3.0</text>
+<text x="629" y="413" font-size="15" fill="#22313f" text-anchor="middle" font-weight="400">보라</text>
+<text x="629" y="434" font-size="14" fill="#51606e" text-anchor="middle" font-weight="400">410nm</text>
+<rect x="686" y="179.4" width="58" height="210.6" fill="#8d6cc9"/>
+<text x="715" y="171.397" font-size="16" fill="#22313f" text-anchor="middle" font-weight="700">3.4</text>
+<text x="715" y="413" font-size="15" fill="#22313f" text-anchor="middle" font-weight="400">자외선A</text>
+<text x="715" y="434" font-size="14" fill="#51606e" text-anchor="middle" font-weight="400">365nm</text>
+<rect x="772" y="133.8" width="58" height="256.2" fill="#5b3a9e"/>
+<text x="801" y="125.766" font-size="16" fill="#22313f" text-anchor="middle" font-weight="700">4.1</text>
+<text x="801" y="413" font-size="15" fill="#22313f" text-anchor="middle" font-weight="400">자외선B</text>
+<text x="801" y="434" font-size="14" fill="#51606e" text-anchor="middle" font-weight="400">300nm</text>
+<line x1="150.0" y1="237.5" x2="860.0" y2="237.5" stroke="#22313f" stroke-width="2.5" stroke-dasharray="8 6"/>
+<rect x="160" y="206" width="235" height="25" fill="#ffffff"/>
+<text x="165" y="225.48" font-size="15" fill="#22313f" text-anchor="start" font-weight="700">나트륨에서 전자를 떼는 값 2.46</text>
+<text x="450" y="470" font-size="16" fill="#22313f" text-anchor="middle" font-weight="400">나트륨 판에 빨간빛을 아무리 세게 비추어도 전자가 나오지 않는다. 파란빛은 약해도 나온다.</text>
+<text x="450" y="498" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">에너지는 1240 ÷ 파장(nm)으로 직접 계산했고, 2.46eV는 교과서의 값이다.</text>
+</svg>

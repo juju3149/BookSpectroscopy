@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 460" width="900" height="460" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">전자기파 지도</title><desc id="d">전파부터 감마선까지 파장 순서로 늘어놓은 띠에서 보이는 빛은 아주 좁은 부분이다</desc>
+<rect width="900" height="460" rx="14" fill="#ffffff"/>
+<text x="450" y="40" font-size="24" fill="#22313f" text-anchor="middle" font-weight="700">눈에 보이는 빛은 아주 좁은 틈이다</text>
+<defs><linearGradient id="v" x1="0" x2="1" y1="0" y2="0"><stop offset="0.0" stop-color="#d7263d"/><stop offset="0.2" stop-color="#f08a24"/><stop offset="0.4" stop-color="#e8c21c"/><stop offset="0.6" stop-color="#2e9e4f"/><stop offset="0.8" stop-color="#2f7fd6"/><stop offset="1.0" stop-color="#6a3fb5"/></linearGradient></defs>
+<rect x="70.0" y="130" width="178.8" height="90" fill="#cfe3f3"/>
+<text x="159.412" y="181" font-size="16" fill="#22313f" text-anchor="middle" font-weight="700">전파</text>
+<rect x="248.8" y="130" width="134.1" height="90" fill="#d5ecd8"/>
+<text x="315.882" y="181" font-size="16" fill="#22313f" text-anchor="middle" font-weight="700">마이크로파</text>
+<rect x="382.9" y="130" width="139.7" height="90" fill="#fbdfd6"/>
+<text x="452.793" y="181" font-size="16" fill="#22313f" text-anchor="middle" font-weight="700">적외선</text>
+<rect x="522.6" y="130" width="12.2" height="90" fill="url(#v)"/>
+<rect x="534.8" y="130" width="71.6" height="90" fill="#e4dbf3"/>
+<text x="570.66" y="181" font-size="16" fill="#22313f" text-anchor="middle" font-weight="700">자외선</text>
+<rect x="606.5" y="130" width="134.1" height="90" fill="#dfe3e8"/>
+<text x="673.529" y="181" font-size="16" fill="#22313f" text-anchor="middle" font-weight="700">엑스선</text>
+<rect x="740.6" y="130" width="89.4" height="90" fill="#c9cfd6"/>
+<text x="785.294" y="181" font-size="16" fill="#22313f" text-anchor="middle" font-weight="700">감마선</text>
+<line x1="528.7" y1="128.0" x2="528.7" y2="104.0" stroke="#22313f" stroke-width="2"/>
+<text x="528.666" y="94" font-size="17" fill="#22313f" text-anchor="middle" font-weight="700">보이는 빛 400-750nm</text>
+<line x1="114.7" y1="220.0" x2="114.7" y2="230.0" stroke="#22313f" stroke-width="2"/>
+<text x="114.706" y="250" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">1km</text>
+<line x1="248.8" y1="220.0" x2="248.8" y2="230.0" stroke="#22313f" stroke-width="2"/>
+<text x="248.824" y="250" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">1m</text>
+<line x1="382.9" y1="220.0" x2="382.9" y2="230.0" stroke="#22313f" stroke-width="2"/>
+<text x="382.941" y="250" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">1mm</text>
+<line x1="517.1" y1="220.0" x2="517.1" y2="230.0" stroke="#22313f" stroke-width="2"/>
+<text x="517.059" y="250" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">1μm</text>
+<line x1="651.2" y1="220.0" x2="651.2" y2="230.0" stroke="#22313f" stroke-width="2"/>
+<text x="651.176" y="250" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">1nm</text>
+<line x1="785.3" y1="220.0" x2="785.3" y2="230.0" stroke="#22313f" stroke-width="2"/>
+<text x="785.294" y="250" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">1pm</text>
+<text x="70" y="278" font-size="15" fill="#51606e" text-anchor="start" font-weight="400">파장이 길다, 알갱이 하나의 에너지가 작다</text>
+<text x="830" y="278" font-size="15" fill="#51606e" text-anchor="end" font-weight="400">파장이 짧다, 에너지가 크다</text>
+<rect x="30" y="305" width="160" height="104" rx="10" fill="#f4f7f9"/>
+<text x="110" y="332" font-size="16" fill="#22313f" text-anchor="middle" font-weight="700">FM 라디오</text>
+<text x="110" y="362" font-size="17" fill="#22313f" text-anchor="middle" font-weight="400">약 3m</text>
+<text x="110" y="390" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">100MHz</text>
+<rect x="200" y="305" width="160" height="104" rx="10" fill="#f4f7f9"/>
+<text x="280" y="332" font-size="16" fill="#22313f" text-anchor="middle" font-weight="700">전자레인지</text>
+<text x="280" y="362" font-size="17" fill="#22313f" text-anchor="middle" font-weight="400">약 12cm</text>
+<text x="280" y="390" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">2.45GHz</text>
+<rect x="370" y="305" width="160" height="104" rx="10" fill="#f4f7f9"/>
+<text x="450" y="332" font-size="16" fill="#22313f" text-anchor="middle" font-weight="700">사람 몸의 열</text>
+<text x="450" y="362" font-size="17" fill="#22313f" text-anchor="middle" font-weight="400">약 9μm</text>
+<text x="450" y="390" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">적외선</text>
+<rect x="540" y="305" width="160" height="104" rx="10" fill="#f4f7f9"/>
+<text x="620" y="332" font-size="16" fill="#22313f" text-anchor="middle" font-weight="700">해의 봉우리</text>
+<text x="620" y="362" font-size="17" fill="#22313f" text-anchor="middle" font-weight="400">약 500nm</text>
+<text x="620" y="390" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">보이는 빛</text>
+<rect x="710" y="305" width="160" height="104" rx="10" fill="#f4f7f9"/>
+<text x="790" y="332" font-size="16" fill="#22313f" text-anchor="middle" font-weight="700">살을 태우는 빛</text>
+<text x="790" y="362" font-size="17" fill="#22313f" text-anchor="middle" font-weight="400">약 300nm</text>
+<text x="790" y="390" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">자외선</text>
+<text x="450" y="440" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">한 칸(1km에서 1m, 1m에서 1mm)마다 1,000배씩 줄어드는 눈금이다. 경계는 실제로는 겹친다.</text>
+</svg>
