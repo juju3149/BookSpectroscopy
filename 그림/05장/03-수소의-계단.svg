@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 548" width="900" height="548" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">수소의 계단</title><desc id="d">전자가 1층으로 내려오면 자외선, 2층으로 내려오면 보이는 빛, 3층으로 내려오면 적외선이 나온다</desc>
+<rect width="900" height="548" rx="14" fill="#ffffff"/>
+<text x="450" y="42" font-size="24" fill="#22313f" text-anchor="middle" font-weight="700">수소의 계단: 줄의 파장은 층 사이의 높이다</text>
+<line x1="170.0" y1="490.0" x2="800.0" y2="490.0" stroke="#22313f" stroke-width="3"/>
+<line x1="170.0" y1="190.0" x2="800.0" y2="190.0" stroke="#22313f" stroke-width="3"/>
+<line x1="170.0" y1="134.4" x2="800.0" y2="134.4" stroke="#22313f" stroke-width="3"/>
+<line x1="170.0" y1="115.0" x2="800.0" y2="115.0" stroke="#8a97a3" stroke-width="1.5"/>
+<line x1="170.0" y1="106.0" x2="800.0" y2="106.0" stroke="#8a97a3" stroke-width="1.5"/>
+<line x1="170.0" y1="101.1" x2="800.0" y2="101.1" stroke="#8a97a3" stroke-width="1.5"/>
+<line x1="170.0" y1="98.2" x2="800.0" y2="98.2" stroke="#8a97a3" stroke-width="1.5"/>
+<line x1="170.0" y1="90.0" x2="800.0" y2="90.0" stroke="#c0392b" stroke-width="2" stroke-dasharray="7 5"/>
+<text x="160" y="86" font-size="15" fill="#c0392b" text-anchor="end" font-weight="400">0  원자를 떠남</text>
+<text x="160" y="495" font-size="16" fill="#22313f" text-anchor="end" font-weight="700">1층  -13.6</text>
+<text x="160" y="195" font-size="16" fill="#22313f" text-anchor="end" font-weight="700">2층  -3.40</text>
+<text x="160" y="143.444" font-size="16" fill="#22313f" text-anchor="end" font-weight="700">3층  -1.51</text>
+<text x="60" y="325.294" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">높이 (eV)</text>
+<line x1="205.0" y1="190.0" x2="205.0" y2="484.0" stroke="#7a56c9" stroke-width="3"/><polygon points="205.0,490.0 200.4,476.0 209.6,476.0" fill="#7a56c9"/>
+<line x1="237.0" y1="134.4" x2="237.0" y2="484.0" stroke="#7a56c9" stroke-width="3"/><polygon points="237.0,490.0 232.4,476.0 241.6,476.0" fill="#7a56c9"/>
+<line x1="269.0" y1="115.0" x2="269.0" y2="484.0" stroke="#7a56c9" stroke-width="3"/><polygon points="269.0,490.0 264.4,476.0 273.6,476.0" fill="#7a56c9"/>
+<line x1="301.0" y1="106.0" x2="301.0" y2="484.0" stroke="#7a56c9" stroke-width="3"/><polygon points="301.0,490.0 296.4,476.0 305.6,476.0" fill="#7a56c9"/>
+<line x1="415.0" y1="134.4" x2="415.0" y2="184.0" stroke="#d7263d" stroke-width="4"/><polygon points="415.0,190.0 410.4,176.0 419.6,176.0" fill="#d7263d"/>
+<line x1="447.0" y1="115.0" x2="447.0" y2="184.0" stroke="#549eb9" stroke-width="4"/><polygon points="447.0,190.0 442.4,176.0 451.6,176.0" fill="#549eb9"/>
+<line x1="479.0" y1="106.0" x2="479.0" y2="184.0" stroke="#6b7dd0" stroke-width="4"/><polygon points="479.0,190.0 474.4,176.0 483.6,176.0" fill="#6b7dd0"/>
+<line x1="511.0" y1="101.1" x2="511.0" y2="184.0" stroke="#7d69c6" stroke-width="4"/><polygon points="511.0,190.0 506.4,176.0 515.6,176.0" fill="#7d69c6"/>
+<line x1="650.0" y1="115.0" x2="650.0" y2="128.4" stroke="#7b4a2d" stroke-width="3"/><polygon points="650.0,134.4 645.4,120.5 654.6,120.5" fill="#7b4a2d"/>
+<line x1="682.0" y1="106.0" x2="682.0" y2="128.4" stroke="#7b4a2d" stroke-width="3"/><polygon points="682.0,134.4 677.4,120.5 686.6,120.5" fill="#7b4a2d"/>
+<line x1="714.0" y1="101.1" x2="714.0" y2="128.4" stroke="#7b4a2d" stroke-width="3"/><polygon points="714.0,134.4 709.4,120.5 718.6,120.5" fill="#7b4a2d"/>
+<text x="340" y="325.294" font-size="17" fill="#5a33a0" text-anchor="start" font-weight="700">라이먼 식구</text>
+<text x="340" y="349.294" font-size="15" fill="#51606e" text-anchor="start" font-weight="400">122nm부터, 자외선</text>
+<text x="463" y="218" font-size="17" fill="#a02a1e" text-anchor="middle" font-weight="700">발머 식구</text>
+<text x="463" y="241" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">656nm부터, 보이는 빛</text>
+<text x="690" y="160.444" font-size="17" fill="#7b4a2d" text-anchor="middle" font-weight="700">파셴 식구</text>
+<text x="690" y="183.444" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">1,876nm부터, 적외선</text>
+<text x="450" y="528" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">높이는 -13.6eV를 층 번호의 제곱으로 나눈 값에 맞추어 그렸다. 파장은 직접 계산한 값이다.</text>
+</svg>

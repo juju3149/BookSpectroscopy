@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 507" width="900" height="507" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">세 가지 스펙트럼</title><desc id="d">달군 고체는 이어진 띠, 옅은 기체는 밝은 줄, 띠 앞의 기체는 같은 자리에 어두운 줄을 만든다</desc>
+<rect width="900" height="507" rx="14" fill="#ffffff"/>
+<defs><linearGradient id="v" x1="0" x2="1" y1="0" y2="0"><stop offset="0.000" stop-color="#6a3fb5"/><stop offset="0.217" stop-color="#2f7fd6"/><stop offset="0.433" stop-color="#2e9e4f"/><stop offset="0.600" stop-color="#e8c21c"/><stop offset="0.700" stop-color="#f08a24"/><stop offset="0.900" stop-color="#d7263d"/><stop offset="1.000" stop-color="#b01f33"/></linearGradient></defs>
+<text x="450" y="42" font-size="24" fill="#22313f" text-anchor="middle" font-weight="700">띠, 밝은 줄, 어두운 줄</text>
+<rect x="25" y="67" width="850" height="98" rx="12" fill="#f4f7f9"/>
+<text x="45" y="102" font-size="19" fill="#22313f" text-anchor="start" font-weight="700">이어진 띠</text>
+<text x="45" y="127" font-size="15" fill="#22313f" text-anchor="start" font-weight="400">달군 고체</text>
+<text x="45" y="150" font-size="15" fill="#51606e" text-anchor="start" font-weight="400">전구의 필라멘트</text>
+<rect x="300" y="81" width="540" height="68" fill="url(#v)"/>
+<rect x="25" y="177" width="850" height="98" rx="12" fill="#f4f7f9"/>
+<text x="45" y="212" font-size="19" fill="#22313f" text-anchor="start" font-weight="700">밝은 줄</text>
+<text x="45" y="237" font-size="15" fill="#22313f" text-anchor="start" font-weight="400">빛을 내는 옅은 기체</text>
+<text x="45" y="260" font-size="15" fill="#51606e" text-anchor="start" font-weight="400">수소를 넣은 방전관</text>
+<rect x="300" y="191" width="540" height="68" fill="#1b2430"/>
+<line x1="318.4" y1="191.0" x2="318.4" y2="259.0" stroke="#7d69c6" stroke-width="4"/>
+<line x1="361.2" y1="191.0" x2="361.2" y2="259.0" stroke="#6b7dd0" stroke-width="4"/>
+<line x1="455.0" y1="191.0" x2="455.0" y2="259.0" stroke="#549eb9" stroke-width="4"/>
+<line x1="761.3" y1="191.0" x2="761.3" y2="259.0" stroke="#e25f5b" stroke-width="4"/>
+<rect x="25" y="287" width="850" height="98" rx="12" fill="#f4f7f9"/>
+<text x="45" y="322" font-size="19" fill="#22313f" text-anchor="start" font-weight="700">어두운 줄</text>
+<text x="45" y="347" font-size="15" fill="#22313f" text-anchor="start" font-weight="400">띠 앞을 옅은 기체가 막음</text>
+<text x="45" y="370" font-size="15" fill="#51606e" text-anchor="start" font-weight="400">흰빛 앞의 들뜬 수소</text>
+<rect x="300" y="301" width="540" height="68" fill="url(#v)"/>
+<line x1="318.4" y1="301.0" x2="318.4" y2="369.0" stroke="#1b2430" stroke-width="4"/>
+<line x1="361.2" y1="301.0" x2="361.2" y2="369.0" stroke="#1b2430" stroke-width="4"/>
+<line x1="455.0" y1="301.0" x2="455.0" y2="369.0" stroke="#1b2430" stroke-width="4"/>
+<line x1="761.3" y1="301.0" x2="761.3" y2="369.0" stroke="#1b2430" stroke-width="4"/>
+<line x1="300.0" y1="400.0" x2="300.0" y2="407.0" stroke="#22313f" stroke-width="2"/>
+<text x="300" y="426" font-size="14" fill="#51606e" text-anchor="middle" font-weight="400">400</text>
+<line x1="390.0" y1="400.0" x2="390.0" y2="407.0" stroke="#22313f" stroke-width="2"/>
+<text x="390" y="426" font-size="14" fill="#51606e" text-anchor="middle" font-weight="400">450</text>
+<line x1="480.0" y1="400.0" x2="480.0" y2="407.0" stroke="#22313f" stroke-width="2"/>
+<text x="480" y="426" font-size="14" fill="#51606e" text-anchor="middle" font-weight="400">500</text>
+<line x1="570.0" y1="400.0" x2="570.0" y2="407.0" stroke="#22313f" stroke-width="2"/>
+<text x="570" y="426" font-size="14" fill="#51606e" text-anchor="middle" font-weight="400">550</text>
+<line x1="660.0" y1="400.0" x2="660.0" y2="407.0" stroke="#22313f" stroke-width="2"/>
+<text x="660" y="426" font-size="14" fill="#51606e" text-anchor="middle" font-weight="400">600</text>
+<line x1="750.0" y1="400.0" x2="750.0" y2="407.0" stroke="#22313f" stroke-width="2"/>
+<text x="750" y="426" font-size="14" fill="#51606e" text-anchor="middle" font-weight="400">650</text>
+<line x1="840.0" y1="400.0" x2="840.0" y2="407.0" stroke="#22313f" stroke-width="2"/>
+<text x="840" y="426" font-size="14" fill="#51606e" text-anchor="middle" font-weight="400">700</text>
+<line x1="300.0" y1="400.0" x2="840.0" y2="400.0" stroke="#22313f" stroke-width="2"/>
+<text x="570" y="452" font-size="16" fill="#22313f" text-anchor="middle" font-weight="400">파장 (nm)</text>
+<text x="450" y="487" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">개념도. 수소의 네 줄은 실제 자리(410, 434, 486, 656nm)에 놓았다. 밝은 줄과 어두운 줄의 자리가 같다.</text>
+</svg>
