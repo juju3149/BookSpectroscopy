@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 441" width="900" height="441" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">원소를 달구는 방법들</title><desc id="d">가스 불꽃, 불꽃에 빛 비추기, 아르곤 플라스마, 화성의 레이저</desc>
+<rect width="900" height="441" rx="14" fill="#ffffff"/>
+<text x="450" y="42" font-size="24" fill="#22313f" text-anchor="middle" font-weight="700">원소를 달구는 방법의 가족사진</text>
+<rect x="30" y="70" width="200" height="290" rx="12" fill="#f4f7f9"/>
+<text x="130" y="100" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">1860년대</text>
+<text x="130" y="265" font-size="17" fill="#22313f" text-anchor="middle" font-weight="700">가스 불꽃</text>
+<text x="130" y="300" font-size="15" fill="#22313f" text-anchor="middle" font-weight="400">소금 몇 가지</text>
+<text x="130" y="328" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">약 2,000K</text>
+<rect x="244" y="70" width="200" height="290" rx="12" fill="#f4f7f9"/>
+<text x="344" y="100" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">1950년대</text>
+<text x="344" y="265" font-size="17" fill="#22313f" text-anchor="middle" font-weight="700">불꽃에 빛 비추기</text>
+<text x="344" y="300" font-size="15" fill="#22313f" text-anchor="middle" font-weight="400">65가지 넘게</text>
+<text x="344" y="328" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">줄어든 빛을 잰다</text>
+<rect x="458" y="70" width="200" height="290" rx="12" fill="#f4f7f9"/>
+<text x="558" y="100" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">요즘 실험실</text>
+<text x="558" y="265" font-size="17" fill="#22313f" text-anchor="middle" font-weight="700">아르곤 플라스마</text>
+<text x="558" y="300" font-size="15" fill="#22313f" text-anchor="middle" font-weight="400">한꺼번에 여럿</text>
+<text x="558" y="328" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">6,000~10,000K</text>
+<rect x="672" y="70" width="200" height="290" rx="12" fill="#f4f7f9"/>
+<text x="772" y="100" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">화성</text>
+<text x="772" y="265" font-size="17" fill="#22313f" text-anchor="middle" font-weight="700">레이저 한 방</text>
+<text x="772" y="300" font-size="15" fill="#22313f" text-anchor="middle" font-weight="400">7m 앞의 바위</text>
+<text x="772" y="328" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">바위가 빛나는 기체로</text>
+<path d="M106 235 Q93 181 130 120 Q167 181 154 235 Z" fill="#9cc3f0" stroke="#4a86c9" stroke-width="2.5"/>
+<circle cx="274" cy="180" r="14" fill="#ffe9a8" stroke="#c9a227" stroke-width="2.5"/>
+<path d="M320 235 Q307 181 344 120 Q381 181 368 235 Z" fill="#dbe8f8" stroke="#7fa6d3" stroke-width="2.5"/>
+<line x1="290.0" y1="180.0" x2="409.0" y2="180.0" stroke="#d9a400" stroke-width="4"/><polygon points="328.8,180.0 314.8,184.6 314.8,175.4" fill="#d9a400"/>
+<line x1="354.0" y1="180.0" x2="409.0" y2="180.0" stroke="#ffffff" stroke-width="0"/>
+<line x1="369.0" y1="180.0" x2="409.0" y2="180.0" stroke="#d9a400" stroke-width="1.5"/>
+<rect x="409" y="160" width="12" height="40" fill="#51606e"/>
+<path d="M530 232 Q516 170 558 118 Q600 170 586 232 Z" fill="#c9b8f2" stroke="#6a4fc0" stroke-width="2.5"/>
+<path d="M546 232 Q540 190 558 155 Q576 190 570 232 Z" fill="#ffffff"/>
+<ellipse cx="558" cy="212" rx="46" ry="6" fill="none" stroke="#b5651d" stroke-width="3"/>
+<ellipse cx="558" cy="222" rx="46" ry="6" fill="none" stroke="#b5651d" stroke-width="3"/>
+<ellipse cx="558" cy="232" rx="46" ry="6" fill="none" stroke="#b5651d" stroke-width="3"/>
+<path d="M782 236 L794 188 L837 180 L860 236 Z" fill="#b5694a" stroke="#7b3f26" stroke-width="2"/>
+<line x1="692.0" y1="130.0" x2="796.0" y2="198.0" stroke="#d7263d" stroke-width="3"/>
+<circle cx="796" cy="198" r="11" fill="#fff3c0" stroke="#d9a400" stroke-width="2.5"/>
+<rect x="680" y="118" width="26" height="18" rx="3" fill="#51606e"/>
+<text x="450" y="393" font-size="17" fill="#22313f" text-anchor="middle" font-weight="700">뜨거울수록 더 많은 원소가, 더 많은 줄을 낸다.</text>
+<text x="450" y="421" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">개념도. 첫 칸의 온도는 불꽃의 대략 값이다. 요즘 플라스마의 온도는 자료의 범위를 옮겼다.</text>
+</svg>

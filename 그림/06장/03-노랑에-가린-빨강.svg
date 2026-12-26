@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 446" width="900" height="446" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">노랑에 가린 빨강</title><desc id="d">맨눈에는 노란 불꽃만 보이지만 분광기에는 나트륨 줄 옆에 리튬의 빨간 줄이 따로 보인다</desc>
+<rect width="900" height="446" rx="14" fill="#ffffff"/>
+<text x="450" y="42" font-size="24" fill="#22313f" text-anchor="middle" font-weight="700">노랑이 다 덮어도, 갈라 보면 남아 있다</text>
+<rect x="35" y="70" width="255" height="290" rx="12" fill="#f4f7f9"/>
+<text x="162" y="100" font-size="18" fill="#22313f" text-anchor="middle" font-weight="700">맨눈</text>
+<path d="M130 275 Q114 204 162 125 Q210 204 194 275 Z" fill="#ffd84a" stroke="#d9a400" stroke-width="2.5"/>
+<text x="162" y="312" font-size="17" fill="#22313f" text-anchor="middle" font-weight="700">온통 노랑</text>
+<text x="162" y="338" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">리튬이 있는지 모른다</text>
+<line x1="300.0" y1="215.0" x2="350.0" y2="215.0" stroke="#22313f" stroke-width="3"/><polygon points="346.5,215.0 332.5,219.6 332.5,210.4" fill="#22313f"/>
+<rect x="360" y="70" width="505" height="290" rx="12" fill="#f4f7f9"/>
+<text x="612" y="100" font-size="18" fill="#22313f" text-anchor="middle" font-weight="700">분광기</text>
+<rect x="385" y="125" width="455" height="120" fill="#1b2430"/>
+<line x1="503.3" y1="125.0" x2="503.3" y2="245.0" stroke="#f0cf3a" stroke-width="7"/>
+<line x1="509.4" y1="125.0" x2="509.4" y2="245.0" stroke="#f0cf3a" stroke-width="7"/>
+<line x1="751.4" y1="125.0" x2="751.4" y2="245.0" stroke="#e2574c" stroke-width="4"/>
+<line x1="385.0" y1="245.0" x2="385.0" y2="252.0" stroke="#22313f" stroke-width="2"/>
+<text x="385" y="271" font-size="14" fill="#51606e" text-anchor="middle" font-weight="400">550</text>
+<line x1="536.7" y1="245.0" x2="536.7" y2="252.0" stroke="#22313f" stroke-width="2"/>
+<text x="536.667" y="271" font-size="14" fill="#51606e" text-anchor="middle" font-weight="400">600</text>
+<line x1="688.3" y1="245.0" x2="688.3" y2="252.0" stroke="#22313f" stroke-width="2"/>
+<text x="688.333" y="271" font-size="14" fill="#51606e" text-anchor="middle" font-weight="400">650</text>
+<line x1="840.0" y1="245.0" x2="840.0" y2="252.0" stroke="#22313f" stroke-width="2"/>
+<text x="840" y="271" font-size="14" fill="#51606e" text-anchor="middle" font-weight="400">700</text>
+<text x="506.333" y="305" font-size="16" fill="#8a6a00" text-anchor="middle" font-weight="700">나트륨 589</text>
+<text x="751.427" y="305" font-size="16" fill="#a02a1e" text-anchor="middle" font-weight="700">리튬 671</text>
+<text x="612" y="338" font-size="17" fill="#22313f" text-anchor="middle" font-weight="700">둘 다 있다</text>
+<text x="450" y="398" font-size="17" fill="#22313f" text-anchor="middle" font-weight="700">색은 섞이지만 자리는 섞이지 않는다.</text>
+<text x="450" y="426" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">개념도. 나트륨의 줄은 보기 쉽게 굵게 그렸다. 가로축은 파장(nm).</text>
+</svg>
