@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 448" width="900" height="448" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">층층이 줄어드는 빛</title><desc id="d">빛 100이 층을 지날 때마다 절반이 되어 다섯 층 뒤에는 3.125가 남는다</desc>
+<rect width="900" height="448" rx="14" fill="#ffffff"/>
+<text x="450" y="42" font-size="24" fill="#22313f" text-anchor="middle" font-weight="700">빛은 빼기가 아니라 나누기로 준다</text>
+<text x="66" y="190" font-size="16" fill="#22313f" text-anchor="middle" font-weight="700">빛 100</text>
+<rect x="130" y="90" width="62" height="190" fill="#e9b872" stroke="#a8672a" stroke-width="2" opacity="0.8"/>
+<text x="161" y="302" font-size="14" fill="#51606e" text-anchor="middle" font-weight="400">1번째 층</text>
+<rect x="270" y="90" width="62" height="190" fill="#e9b872" stroke="#a8672a" stroke-width="2" opacity="0.8"/>
+<text x="301" y="302" font-size="14" fill="#51606e" text-anchor="middle" font-weight="400">2번째 층</text>
+<rect x="410" y="90" width="62" height="190" fill="#e9b872" stroke="#a8672a" stroke-width="2" opacity="0.8"/>
+<text x="441" y="302" font-size="14" fill="#51606e" text-anchor="middle" font-weight="400">3번째 층</text>
+<rect x="550" y="90" width="62" height="190" fill="#e9b872" stroke="#a8672a" stroke-width="2" opacity="0.8"/>
+<text x="581" y="302" font-size="14" fill="#51606e" text-anchor="middle" font-weight="400">4번째 층</text>
+<rect x="690" y="90" width="62" height="190" fill="#e9b872" stroke="#a8672a" stroke-width="2" opacity="0.8"/>
+<text x="721" y="302" font-size="14" fill="#51606e" text-anchor="middle" font-weight="400">5번째 층</text>
+<rect x="100" y="130.0" width="30" height="110.0" fill="#f3d64e" opacity="0.85"/>
+<rect x="192" y="157.5" width="78" height="55.0" fill="#f3d64e" opacity="0.85"/>
+<text x="231" y="147.5" font-size="17" fill="#22313f" text-anchor="middle" font-weight="700">50</text>
+<rect x="332" y="171.2" width="78" height="27.5" fill="#f3d64e" opacity="0.85"/>
+<text x="371" y="161.25" font-size="17" fill="#22313f" text-anchor="middle" font-weight="700">25</text>
+<rect x="472" y="178.1" width="78" height="13.8" fill="#f3d64e" opacity="0.85"/>
+<text x="511" y="168.125" font-size="17" fill="#22313f" text-anchor="middle" font-weight="700">12.5</text>
+<rect x="612" y="181.6" width="78" height="6.9" fill="#f3d64e" opacity="0.85"/>
+<text x="651" y="170" font-size="17" fill="#22313f" text-anchor="middle" font-weight="700">6.25</text>
+<rect x="752" y="183.3" width="88" height="3.4" fill="#f3d64e" opacity="0.85"/>
+<text x="795" y="170" font-size="17" fill="#22313f" text-anchor="middle" font-weight="700">3.125</text>
+<line x1="60.0" y1="335.0" x2="840.0" y2="335.0" stroke="#dfe5ea" stroke-width="1.5"/>
+<text x="450" y="368" font-size="17" fill="#22313f" text-anchor="middle" font-weight="400">층마다 들어온 빛의 절반을 빼앗으면 100, 50, 25, 12.5, 6.25, 3.125로 준다.</text>
+<text x="450" y="398" font-size="16" fill="#22313f" text-anchor="middle" font-weight="400">아무리 두꺼워도 0이 되지는 않는다. 두 배로 짙은 간장은 층을 두 배로 겹친 것과 같다.</text>
+<text x="450" y="428" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">한 층이 절반을 빼앗는다고 정해 직접 계산했다.</text>
+</svg>
