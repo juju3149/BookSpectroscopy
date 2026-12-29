@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 446" width="900" height="446" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">캄캄한 곳에서 켜진 유리관</title><desc id="d">키니네 용액이 든 유리관을 스펙트럼의 보라 바깥으로 옮기면 푸르게 빛난다</desc>
+<rect width="900" height="446" rx="14" fill="#ffffff"/>
+<defs><linearGradient id="v" x1="0" x2="1" y1="0" y2="0"><stop offset="0.000" stop-color="#6a3fb5"/><stop offset="0.217" stop-color="#2f7fd6"/><stop offset="0.433" stop-color="#2e9e4f"/><stop offset="0.600" stop-color="#e8c21c"/><stop offset="0.700" stop-color="#f08a24"/><stop offset="0.900" stop-color="#d7263d"/><stop offset="1.000" stop-color="#b01f33"/></linearGradient></defs>
+<text x="450" y="42" font-size="24" fill="#22313f" text-anchor="middle" font-weight="700">캄캄한 곳에서 켜진 유리관</text>
+<rect x="30" y="65" width="840" height="300" rx="12" fill="#1b2430"/>
+<rect x="330" y="100" width="470" height="70" fill="url(#v)"/>
+<rect x="110" y="100" width="220" height="70" fill="#2b3646" stroke="#8a97a3" stroke-width="2" stroke-dasharray="7 6"/>
+<text x="565" y="92" font-size="16" fill="#ffffff" text-anchor="middle" font-weight="700">눈에 보이는 빛</text>
+<text x="220" y="92" font-size="16" fill="#ffffff" text-anchor="middle" font-weight="700">보라 바깥 (자외선)</text>
+<text x="220" y="141" font-size="15" fill="#c5d0da" text-anchor="middle" font-weight="400">아무것도 안 보인다</text>
+<path d="M685,205 V315 a15,15 0 0 0 30,0 V205" fill="#46566a" fill-opacity="0.5" stroke="#dfe8f0" stroke-width="2.5"/>
+<path d="M485,205 V315 a15,15 0 0 0 30,0 V205" fill="#46566a" fill-opacity="0.5" stroke="#dfe8f0" stroke-width="2.5"/>
+<path d="M235,205 V315 a15,15 0 0 0 30,0 V205" fill="#7fb4ff" fill-opacity="0.95" stroke="#dfe8f0" stroke-width="2.5"/>
+<line x1="655.0" y1="262.0" x2="560.0" y2="262.0" stroke="#dfe8f0" stroke-width="3"/><polygon points="579.5,262.0 593.5,257.4 593.5,266.6" fill="#dfe8f0"/>
+<line x1="455.0" y1="262.0" x2="300.0" y2="262.0" stroke="#dfe8f0" stroke-width="3"/><polygon points="337.5,262.0 351.5,257.4 351.5,266.6" fill="#dfe8f0"/>
+<text x="700" y="352" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="400">빨강: 물처럼 맑다</text>
+<text x="500" y="352" font-size="15" fill="#ffffff" text-anchor="middle" font-weight="400">파랑: 아직 맑다</text>
+<text x="250" y="352" font-size="15" fill="#a9ccff" text-anchor="middle" font-weight="700">보라 바깥: 푸르게 빛난다</text>
+<text x="450" y="398" font-size="16" fill="#22313f" text-anchor="middle" font-weight="400">키니네 용액이 든 유리관을 빨강에서 보라 바깥으로 옮긴다. 스토크스가 1852년에 적은 실험이다.</text>
+<text x="450" y="426" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">개념도. 유리관과 스펙트럼의 크기는 실제와 다르다.</text>
+</svg>
