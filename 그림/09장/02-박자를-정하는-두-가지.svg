@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 476" width="900" height="476" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">박자를 정하는 두 가지</title><desc id="d">염화수소 2886, 무거운 수소로 바꾸면 2070, 일산화탄소 2143. 무거우면 느려지고 결합이 세면 빨라진다</desc>
+<rect width="900" height="476" rx="14" fill="#ffffff"/>
+<text x="450" y="42" font-size="24" fill="#22313f" text-anchor="middle" font-weight="700">박자를 정하는 두 가지</text>
+<rect x="30" y="77" width="840" height="92" rx="12" fill="#f4f7f9"/>
+<text x="50" y="131" font-size="17" fill="#22313f" text-anchor="start" font-weight="700">염화수소</text>
+<path d="M291.0 125.0 L301.0 125.0 L304.0 112.0 L310.1 138.0 L316.2 112.0 L322.2 138.0 L328.3 112.0 L334.4 138.0 L340.5 112.0 L346.5 138.0 L352.6 112.0 L358.7 138.0 L364.8 112.0 L370.8 138.0 L376.9 112.0 L383.0 138.0 L386.0 125.0 L396.0 125.0" fill="none" stroke="#51606e" stroke-width="3" opacity="1"/>
+<circle cx="275" cy="125" r="16" fill="#dbe7f5" stroke="#22313f" stroke-width="2"/>
+<text x="275" y="131" font-size="16" fill="#22313f" text-anchor="middle" font-weight="700">H</text>
+<circle cx="430" cy="125" r="34" fill="#dbe7f5" stroke="#22313f" stroke-width="2"/>
+<text x="430" y="131" font-size="16" fill="#22313f" text-anchor="middle" font-weight="700">Cl</text>
+<rect x="500" y="111" width="250" height="28" fill="#2f5fc4" opacity="0.85"/>
+<text x="760" y="131" font-size="18" fill="#22313f" text-anchor="start" font-weight="700">2,886</text>
+<text x="500" y="159" font-size="14" fill="#51606e" text-anchor="start" font-weight="400">처음</text>
+<rect x="30" y="182" width="840" height="92" rx="12" fill="#f4f7f9"/>
+<text x="50" y="236" font-size="17" fill="#22313f" text-anchor="start" font-weight="700">무거운 수소로 바꾸면</text>
+<path d="M297.0 230.0 L307.0 230.0 L309.8 217.0 L315.5 243.0 L321.1 217.0 L326.8 243.0 L332.4 217.0 L338.0 243.0 L343.7 217.0 L349.3 243.0 L355.0 217.0 L360.6 243.0 L366.2 217.0 L371.9 243.0 L377.5 217.0 L383.2 243.0 L386.0 230.0 L396.0 230.0" fill="none" stroke="#51606e" stroke-width="3" opacity="1"/>
+<circle cx="275" cy="230" r="22" fill="#dbe7f5" stroke="#22313f" stroke-width="2"/>
+<text x="275" y="236" font-size="16" fill="#22313f" text-anchor="middle" font-weight="700">D</text>
+<circle cx="430" cy="230" r="34" fill="#dbe7f5" stroke="#22313f" stroke-width="2"/>
+<text x="430" y="236" font-size="16" fill="#22313f" text-anchor="middle" font-weight="700">Cl</text>
+<rect x="500" y="216" width="179" height="28" fill="#2f5fc4" opacity="0.85"/>
+<text x="689.314" y="236" font-size="18" fill="#22313f" text-anchor="start" font-weight="700">2,070</text>
+<text x="500" y="264" font-size="14" fill="#51606e" text-anchor="start" font-weight="400">느려진다</text>
+<rect x="30" y="287" width="840" height="92" rx="12" fill="#f4f7f9"/>
+<text x="50" y="341" font-size="17" fill="#22313f" text-anchor="start" font-weight="700">일산화탄소</text>
+<path d="M303.0 335.0 L313.0 335.0 L314.6 322.0 L317.8 348.0 L320.9 322.0 L324.1 348.0 L327.2 322.0 L330.4 348.0 L333.6 322.0 L336.8 348.0 L339.9 322.0 L343.1 348.0 L346.2 322.0 L349.4 348.0 L352.6 322.0 L355.8 348.0 L358.9 322.0 L362.1 348.0 L365.2 322.0 L368.4 348.0 L371.6 322.0 L374.8 348.0 L377.9 322.0 L381.1 348.0 L384.2 322.0 L387.4 348.0 L389.0 335.0 L399.0 335.0" fill="none" stroke="#c0392b" stroke-width="5" opacity="1"/>
+<circle cx="275" cy="335" r="28" fill="#dbe7f5" stroke="#22313f" stroke-width="2"/>
+<text x="275" y="341" font-size="16" fill="#22313f" text-anchor="middle" font-weight="700">C</text>
+<circle cx="430" cy="335" r="31" fill="#dbe7f5" stroke="#22313f" stroke-width="2"/>
+<text x="430" y="341" font-size="16" fill="#22313f" text-anchor="middle" font-weight="700">O</text>
+<rect x="500" y="321" width="186" height="28" fill="#c0392b" opacity="0.85"/>
+<text x="695.638" y="341" font-size="18" fill="#22313f" text-anchor="start" font-weight="700">2,143</text>
+<text x="500" y="369" font-size="14" fill="#51606e" text-anchor="start" font-weight="400">용수철이 네 배쯤 세다</text>
+<text x="450" y="428" font-size="16" fill="#22313f" text-anchor="middle" font-weight="400">가벼울수록, 용수철이 셀수록 빨리 흔들린다. 숫자는 1cm 안에 드는 물결의 수이다.</text>
+<text x="450" y="456" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">염화수소와 일산화탄소는 잰 값이고, 무거운 수소의 값은 무게만 바꾸어 직접 계산했다.</text>
+</svg>

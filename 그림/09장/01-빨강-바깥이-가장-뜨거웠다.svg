@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 472" width="900" height="472" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">빨강 바깥이 가장 뜨거웠다</title><desc id="d">허셜의 온도계는 보라 2도, 초록 3과 4분의 1도, 빨강 6과 8분의 7도 올랐고 빨강 바깥에서 더 높았다</desc>
+<rect width="900" height="472" rx="14" fill="#ffffff"/>
+<defs><linearGradient id="v" x1="0" x2="1" y1="0" y2="0"><stop offset="0.000" stop-color="#6a3fb5"/><stop offset="0.217" stop-color="#2f7fd6"/><stop offset="0.433" stop-color="#2e9e4f"/><stop offset="0.600" stop-color="#e8c21c"/><stop offset="0.700" stop-color="#f08a24"/><stop offset="0.900" stop-color="#d7263d"/><stop offset="1.000" stop-color="#b01f33"/></linearGradient></defs>
+<text x="450" y="42" font-size="24" fill="#22313f" text-anchor="middle" font-weight="700">빨강 바깥이 가장 뜨거웠다</text>
+<rect x="120" y="70" width="480" height="60" fill="url(#v)"/>
+<rect x="600" y="70" width="210" height="60" fill="#f4f7f9" stroke="#8a97a3" stroke-width="2" stroke-dasharray="7 6"/>
+<text x="705" y="106" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">아무것도 안 보인다</text>
+<rect x="156" y="160" width="28" height="180" rx="14" fill="#fff" stroke="#51606e" stroke-width="2"/>
+<rect x="163" y="296" width="14" height="34" fill="#7a56c9"/>
+<circle cx="170" cy="340" r="20" fill="#7a56c9"/>
+<text x="170" y="388" font-size="17" fill="#22313f" text-anchor="middle" font-weight="700">보라 2</text>
+<rect x="316" y="160" width="28" height="180" rx="14" fill="#fff" stroke="#51606e" stroke-width="2"/>
+<rect x="323" y="275" width="14" height="55" fill="#2e7d4a"/>
+<circle cx="330" cy="340" r="20" fill="#2e7d4a"/>
+<text x="330" y="388" font-size="17" fill="#22313f" text-anchor="middle" font-weight="700">초록 3¼</text>
+<rect x="516" y="160" width="28" height="180" rx="14" fill="#fff" stroke="#51606e" stroke-width="2"/>
+<rect x="523" y="213" width="14" height="117" fill="#c0392b"/>
+<circle cx="530" cy="340" r="20" fill="#c0392b"/>
+<text x="530" y="388" font-size="17" fill="#22313f" text-anchor="middle" font-weight="700">빨강 6⅞</text>
+<rect x="691" y="160" width="28" height="180" rx="14" fill="#fff" stroke="#51606e" stroke-width="2"/>
+<rect x="698" y="183" width="14" height="150" fill="#7a1f14"/>
+<circle cx="705" cy="340" r="20" fill="#7a1f14"/>
+<text x="705" y="388" font-size="17" fill="#7a1f14" text-anchor="middle" font-weight="700">빨강 바깥: 더 높다</text>
+<text x="450" y="424" font-size="16" fill="#22313f" text-anchor="middle" font-weight="400">숫자는 방보다 오른 온도(화씨 도)이다. 허셜이 1800년에 온도계로 재었다.</text>
+<text x="450" y="452" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">빨강 바깥의 눈금은 가장 높았다는 뜻으로만 그렸다. 스펙트럼의 폭은 실제와 다르다.</text>
+</svg>

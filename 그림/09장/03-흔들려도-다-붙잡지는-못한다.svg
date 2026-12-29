@@ -1,0 +1,69 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 560" width="900" height="560" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">흔들려도 다 빛을 붙잡지는 못한다</title><desc id="d">질소와 이산화탄소의 대칭 늘기는 적외선을 붙잡지 못하고 굽히기와 엇갈려 늘기는 붙잡는다</desc>
+<rect width="900" height="560" rx="14" fill="#ffffff"/>
+<text x="450" y="42" font-size="24" fill="#22313f" text-anchor="middle" font-weight="700">흔들려도 다 빛을 붙잡지는 못한다</text>
+<rect x="30" y="75" width="410" height="195" rx="12" fill="#f4f7f9"/>
+<text x="235" y="105" font-size="18" fill="#22313f" text-anchor="middle" font-weight="700">질소: 늘었다 줄었다</text>
+<text x="235" y="237" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">양쪽이 똑같아 치우치지 않는다</text>
+<text x="235" y="259" font-size="16" fill="#c0392b" text-anchor="middle" font-weight="700">못 붙잡는다</text>
+<line x1="185.0" y1="167.0" x2="285.0" y2="167.0" stroke="#22313f" stroke-width="6"/>
+<circle cx="185" cy="167" r="26" fill="#cfe0f7" stroke="#22313f" stroke-width="2"/>
+<text x="185" y="173" font-size="16" fill="#22313f" text-anchor="middle" font-weight="700">N</text>
+<circle cx="285" cy="167" r="26" fill="#cfe0f7" stroke="#22313f" stroke-width="2"/>
+<text x="285" y="173" font-size="16" fill="#22313f" text-anchor="middle" font-weight="700">N</text>
+<line x1="153.0" y1="167.0" x2="110.0" y2="167.0" stroke="#c2571a" stroke-width="4"/>
+<polygon points="98.0,167.0 116.6,160.9 116.6,173.1" fill="#c2571a"/>
+<line x1="317.0" y1="167.0" x2="360.0" y2="167.0" stroke="#c2571a" stroke-width="4"/>
+<polygon points="372.0,167.0 353.4,173.1 353.4,160.9" fill="#c2571a"/>
+<rect x="460" y="75" width="410" height="195" rx="12" fill="#f4f7f9"/>
+<text x="665" y="105" font-size="18" fill="#22313f" text-anchor="middle" font-weight="700">이산화탄소: 함께 늘기</text>
+<text x="665" y="237" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">양쪽이 비겨서 치우치지 않는다</text>
+<text x="665" y="259" font-size="16" fill="#c0392b" text-anchor="middle" font-weight="700">못 붙잡는다</text>
+<line x1="590.0" y1="167.0" x2="740.0" y2="167.0" stroke="#22313f" stroke-width="5"/>
+<circle cx="590" cy="167" r="22" fill="#f6c9c2" stroke="#22313f" stroke-width="2"/>
+<text x="590" y="173" font-size="16" fill="#22313f" text-anchor="middle" font-weight="700">O</text>
+<circle cx="665" cy="167" r="24" fill="#cfd6dd" stroke="#22313f" stroke-width="2"/>
+<text x="665" y="173" font-size="16" fill="#22313f" text-anchor="middle" font-weight="700">C</text>
+<circle cx="740" cy="167" r="22" fill="#f6c9c2" stroke="#22313f" stroke-width="2"/>
+<text x="740" y="173" font-size="16" fill="#22313f" text-anchor="middle" font-weight="700">O</text>
+<line x1="562.0" y1="167.0" x2="523.0" y2="167.0" stroke="#c2571a" stroke-width="4"/>
+<polygon points="511.0,167.0 529.6,160.9 529.6,173.1" fill="#c2571a"/>
+<line x1="768.0" y1="167.0" x2="807.0" y2="167.0" stroke="#c2571a" stroke-width="4"/>
+<polygon points="819.0,167.0 800.4,173.1 800.4,160.9" fill="#c2571a"/>
+<rect x="30" y="285" width="410" height="195" rx="12" fill="#f4f7f9"/>
+<text x="235" y="315" font-size="18" fill="#22313f" text-anchor="middle" font-weight="700">이산화탄소: 굽히기</text>
+<text x="235" y="447" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">1cm에 물결 667개, 파장 약 15µm</text>
+<text x="235" y="469" font-size="16" fill="#2e7d4a" text-anchor="middle" font-weight="700">붙잡는다</text>
+<line x1="160.0" y1="375.0" x2="310.0" y2="375.0" stroke="#22313f" stroke-width="5"/>
+<circle cx="160" cy="375" r="22" fill="#f6c9c2" stroke="#22313f" stroke-width="2"/>
+<text x="160" y="381" font-size="16" fill="#22313f" text-anchor="middle" font-weight="700">O</text>
+<circle cx="235" cy="375" r="24" fill="#cfd6dd" stroke="#22313f" stroke-width="2"/>
+<text x="235" y="381" font-size="16" fill="#22313f" text-anchor="middle" font-weight="700">C</text>
+<circle cx="310" cy="375" r="22" fill="#f6c9c2" stroke="#22313f" stroke-width="2"/>
+<text x="310" y="381" font-size="16" fill="#22313f" text-anchor="middle" font-weight="700">O</text>
+<line x1="160.0" y1="351.0" x2="160.0" y2="331.0" stroke="#c2571a" stroke-width="4"/>
+<polygon points="160.0,319.0 166.1,337.6 153.9,337.6" fill="#c2571a"/>
+<line x1="310.0" y1="351.0" x2="310.0" y2="331.0" stroke="#c2571a" stroke-width="4"/>
+<polygon points="310.0,319.0 316.1,337.6 303.9,337.6" fill="#c2571a"/>
+<line x1="235.0" y1="401.0" x2="235.0" y2="421.0" stroke="#c2571a" stroke-width="4"/>
+<polygon points="235.0,433.0 228.9,414.4 241.1,414.4" fill="#c2571a"/>
+<rect x="460" y="285" width="410" height="195" rx="12" fill="#f4f7f9"/>
+<text x="665" y="315" font-size="18" fill="#22313f" text-anchor="middle" font-weight="700">이산화탄소: 엇갈려 늘기</text>
+<text x="665" y="447" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">1cm에 물결 2,349개, 파장 약 4.3µm</text>
+<text x="665" y="469" font-size="16" fill="#2e7d4a" text-anchor="middle" font-weight="700">붙잡는다</text>
+<line x1="590.0" y1="377.0" x2="740.0" y2="377.0" stroke="#22313f" stroke-width="5"/>
+<circle cx="590" cy="377" r="22" fill="#f6c9c2" stroke="#22313f" stroke-width="2"/>
+<text x="590" y="383" font-size="16" fill="#22313f" text-anchor="middle" font-weight="700">O</text>
+<circle cx="665" cy="377" r="24" fill="#cfd6dd" stroke="#22313f" stroke-width="2"/>
+<text x="665" y="383" font-size="16" fill="#22313f" text-anchor="middle" font-weight="700">C</text>
+<circle cx="740" cy="377" r="22" fill="#f6c9c2" stroke="#22313f" stroke-width="2"/>
+<text x="740" y="383" font-size="16" fill="#22313f" text-anchor="middle" font-weight="700">O</text>
+<line x1="562.0" y1="377.0" x2="523.0" y2="377.0" stroke="#c2571a" stroke-width="4"/>
+<polygon points="511.0,377.0 529.6,370.9 529.6,383.1" fill="#c2571a"/>
+<line x1="817.0" y1="377.0" x2="777.0" y2="377.0" stroke="#c2571a" stroke-width="4"/>
+<polygon points="765.0,377.0 783.6,370.9 783.6,383.1" fill="#c2571a"/>
+<line x1="657.0" y1="341.0" x2="697.0" y2="341.0" stroke="#c2571a" stroke-width="4"/>
+<polygon points="709.0,341.0 690.4,347.1 690.4,334.9" fill="#c2571a"/>
+<text x="450" y="512" font-size="17" fill="#22313f" text-anchor="middle" font-weight="400">흔들릴 때 전기의 치우침이 바뀌어야 적외선이 손잡이를 잡는다.</text>
+<text x="450" y="540" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">개념도. 화살표는 움직이는 방향이고 크기는 과장했다. 숫자는 NIST의 값이다.</text>
+</svg>
