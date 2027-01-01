@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 476" width="900" height="476" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">병을 열지 않고 속을 본다</title><desc id="d">비춘 자리에서 몇 밀리미터 떨어진 곳의 빛에는 속을 지나온 빛이 더 많이 섞인다</desc>
+<rect width="900" height="476" rx="14" fill="#ffffff"/>
+<text x="450" y="42" font-size="24" fill="#22313f" text-anchor="middle" font-weight="700">병을 열지 않고 속을 본다</text>
+<rect x="30" y="65" width="410" height="330" rx="12" fill="#f4f7f9"/>
+<text x="235" y="96" font-size="19" fill="#22313f" text-anchor="middle" font-weight="700">비춘 자리에서 받기</text>
+<rect x="55" y="190" width="360" height="26" fill="#8a97a3"/>
+<rect x="55" y="216" width="360" height="100" fill="#f3d9a6"/>
+<text x="70" y="209" font-size="15" fill="#fff" text-anchor="start" font-weight="700">병</text>
+<text x="70" y="304" font-size="15" fill="#7a5600" text-anchor="start" font-weight="700">내용물</text>
+<line x1="170" y1="112" x2="170" y2="187" stroke="#2e7d4a" stroke-width="6"/>
+<polygon points="170.0,202.0 162.4,178.7 177.6,178.7" fill="#2e7d4a"/>
+<text x="156" y="140" font-size="15" fill="#2e7d4a" text-anchor="end" font-weight="700">레이저</text>
+<path d="M170.0 190.0 L180.0 206.0 L192.0 190.0" fill="none" stroke="#c2571a" stroke-width="3.5" opacity="1"/>
+<line x1="196" y1="187" x2="196" y2="122" stroke="#c2571a" stroke-width="6"/>
+<polygon points="196.0,107.0 203.6,130.3 188.4,130.3" fill="#c2571a"/>
+<text x="212" y="140" font-size="15" fill="#c2571a" text-anchor="start" font-weight="700">받는 곳</text>
+<text x="235" y="346" font-size="17" fill="#22313f" text-anchor="middle" font-weight="700">병의 신호가 크다</text>
+<text x="235" y="372" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">겉에서 바로 튕긴 빛이 많다</text>
+<rect x="460" y="65" width="410" height="330" rx="12" fill="#f4f7f9"/>
+<text x="665" y="96" font-size="19" fill="#22313f" text-anchor="middle" font-weight="700">몇 mm 옆에서 받기</text>
+<rect x="485" y="190" width="360" height="26" fill="#8a97a3"/>
+<rect x="485" y="216" width="360" height="100" fill="#f3d9a6"/>
+<text x="500" y="209" font-size="15" fill="#fff" text-anchor="start" font-weight="700">병</text>
+<text x="500" y="304" font-size="15" fill="#7a5600" text-anchor="start" font-weight="700">내용물</text>
+<line x1="600" y1="112" x2="600" y2="187" stroke="#2e7d4a" stroke-width="6"/>
+<polygon points="600.0,202.0 592.4,178.7 607.6,178.7" fill="#2e7d4a"/>
+<text x="586" y="140" font-size="15" fill="#2e7d4a" text-anchor="end" font-weight="700">레이저</text>
+<path d="M600.0 216.0 L618.0 262.0 L590.0 288.0 L640.0 300.0 L662.0 258.0 L695.0 284.0 L718.0 240.0 L720.0 216.0" fill="none" stroke="#c2571a" stroke-width="3.5" opacity="1"/>
+<line x1="720" y1="190" x2="720" y2="122" stroke="#c2571a" stroke-width="6"/>
+<polygon points="720.0,107.0 727.6,130.3 712.4,130.3" fill="#c2571a"/>
+<text x="734" y="140" font-size="15" fill="#c2571a" text-anchor="start" font-weight="700">받는 곳</text>
+<line x1="604" y1="178" x2="714" y2="178" stroke="#22313f" stroke-width="1.5" stroke-dasharray="4 4"/>
+<text x="660" y="172" font-size="14" fill="#22313f" text-anchor="middle" font-weight="400">몇 mm</text>
+<text x="665" y="346" font-size="17" fill="#22313f" text-anchor="middle" font-weight="700">속의 신호가 커진다</text>
+<text x="665" y="372" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">속을 헤매다 나온 빛이 많다</text>
+<text x="450" y="428" font-size="17" fill="#22313f" text-anchor="middle" font-weight="400">두 자리에서 잰 것을 빼면 병의 몫이 지워지고 속의 것이 남는다.</text>
+<text x="450" y="456" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">개념도. 빛의 길은 실제로는 훨씬 더 여러 번 꺾인다.</text>
+</svg>

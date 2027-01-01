@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 462" width="900" height="462" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">빛이 튕겨 나올 때 생기는 세 가지</title><desc id="d">스토크스는 에너지를 남기고 레일리는 그대로, 안티스토크스는 에너지를 더 얻어 나온다</desc>
+<rect width="900" height="462" rx="14" fill="#ffffff"/>
+<text x="450" y="42" font-size="24" fill="#22313f" text-anchor="middle" font-weight="700">빛이 튕겨 나올 때 생기는 세 가지</text>
+<rect x="30" y="65" width="268" height="318" rx="12" fill="#f4f7f9"/>
+<text x="164" y="96" font-size="19" fill="#22313f" text-anchor="middle" font-weight="700">조금 빼앗긴다</text>
+<text x="164" y="120" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">스토크스: 더 긴 파장</text>
+<line x1="60" y1="320" x2="268" y2="320" stroke="#22313f" stroke-width="4"/>
+<line x1="60" y1="272" x2="268" y2="272" stroke="#22313f" stroke-width="2.5"/>
+<text x="268" y="338" font-size="12" fill="#51606e" text-anchor="end" font-weight="400">가만히 있는 계단</text>
+<text x="268" y="266" font-size="12" fill="#51606e" text-anchor="end" font-weight="400">흔들리는 계단</text>
+<line x1="80" y1="170" x2="180" y2="170" stroke="#8a97a3" stroke-width="2" stroke-dasharray="6 5"/>
+<line x1="105" y1="320" x2="105" y2="181" stroke="#2e7d4a" stroke-width="5"/>
+<polygon points="105.0,168.0 111.6,188.2 98.4,188.2" fill="#2e7d4a"/>
+<line x1="155" y1="170" x2="155" y2="261" stroke="#c0392b" stroke-width="5"/>
+<polygon points="155.0,274.0 148.4,253.8 161.6,253.8" fill="#c0392b"/>
+<text x="164" y="369" font-size="15" fill="#22313f" text-anchor="middle" font-weight="700">분자가 조금 받는다</text>
+<rect x="316" y="65" width="268" height="318" rx="12" fill="#f4f7f9"/>
+<text x="450" y="96" font-size="19" fill="#22313f" text-anchor="middle" font-weight="700">그대로 튕긴다</text>
+<text x="450" y="120" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">레일리: 같은 파장</text>
+<line x1="346" y1="320" x2="554" y2="320" stroke="#22313f" stroke-width="4"/>
+<line x1="346" y1="272" x2="554" y2="272" stroke="#22313f" stroke-width="2.5"/>
+<text x="554" y="338" font-size="12" fill="#51606e" text-anchor="end" font-weight="400">가만히 있는 계단</text>
+<text x="554" y="266" font-size="12" fill="#51606e" text-anchor="end" font-weight="400">흔들리는 계단</text>
+<line x1="366" y1="170" x2="466" y2="170" stroke="#8a97a3" stroke-width="2" stroke-dasharray="6 5"/>
+<line x1="391" y1="320" x2="391" y2="181" stroke="#2e7d4a" stroke-width="5"/>
+<polygon points="391.0,168.0 397.6,188.2 384.4,188.2" fill="#2e7d4a"/>
+<line x1="441" y1="170" x2="441" y2="309" stroke="#2e7d4a" stroke-width="5"/>
+<polygon points="441.0,322.0 434.4,301.8 447.6,301.8" fill="#2e7d4a"/>
+<text x="450" y="369" font-size="15" fill="#22313f" text-anchor="middle" font-weight="700">거의 모든 빛</text>
+<rect x="602" y="65" width="268" height="318" rx="12" fill="#f4f7f9"/>
+<text x="736" y="96" font-size="19" fill="#22313f" text-anchor="middle" font-weight="700">조금 얹어 온다</text>
+<text x="736" y="120" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">안티스토크스: 더 짧은 파장</text>
+<line x1="632" y1="320" x2="840" y2="320" stroke="#22313f" stroke-width="4"/>
+<line x1="632" y1="272" x2="840" y2="272" stroke="#22313f" stroke-width="2.5"/>
+<text x="840" y="338" font-size="12" fill="#51606e" text-anchor="end" font-weight="400">가만히 있는 계단</text>
+<text x="840" y="266" font-size="12" fill="#51606e" text-anchor="end" font-weight="400">흔들리는 계단</text>
+<line x1="652" y1="140" x2="752" y2="140" stroke="#8a97a3" stroke-width="2" stroke-dasharray="6 5"/>
+<line x1="677" y1="272" x2="677" y2="151" stroke="#2e7d4a" stroke-width="5"/>
+<polygon points="677.0,138.0 683.6,158.2 670.4,158.2" fill="#2e7d4a"/>
+<line x1="727" y1="140" x2="727" y2="309" stroke="#2f5fc4" stroke-width="5"/>
+<polygon points="727.0,322.0 720.4,301.8 733.6,301.8" fill="#2f5fc4"/>
+<text x="736" y="369" font-size="15" fill="#22313f" text-anchor="middle" font-weight="700">분자가 조금 내놓는다</text>
+<text x="450" y="414" font-size="17" fill="#22313f" text-anchor="middle" font-weight="400">내려올 때 다른 계단에 서면 빛의 색이 꼭 계단 하나만큼 달라진다.</text>
+<text x="450" y="442" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">화살표의 길이가 빛 알갱이의 에너지이다. 점선은 분자가 머무는 계단이 아니라 잠깐 지나는 높이이다.</text>
+</svg>
