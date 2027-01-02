@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 468" width="900" height="468" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">원자의 층에서 되비친 빛</title><desc id="d">결정의 층에서 되비친 엑스선은 층 사이 간격과 각도가 맞을 때만 세진다</desc>
+<rect width="900" height="468" rx="14" fill="#ffffff"/>
+<text x="450" y="42" font-size="24" fill="#22313f" text-anchor="middle" font-weight="700">원자의 층에서 되비친 빛</text>
+<rect x="30" y="65" width="480" height="320" rx="12" fill="#f4f7f9"/>
+<rect x="530" y="65" width="340" height="320" rx="12" fill="#f4f7f9"/>
+<circle cx="75" cy="210" r="14" fill="#cfe0f7" stroke="#22313f" stroke-width="1.5"/>
+<circle cx="140" cy="210" r="9" fill="#f6c9c2" stroke="#22313f" stroke-width="1.5"/>
+<circle cx="205" cy="210" r="14" fill="#cfe0f7" stroke="#22313f" stroke-width="1.5"/>
+<circle cx="270" cy="210" r="9" fill="#f6c9c2" stroke="#22313f" stroke-width="1.5"/>
+<circle cx="335" cy="210" r="14" fill="#cfe0f7" stroke="#22313f" stroke-width="1.5"/>
+<circle cx="400" cy="210" r="9" fill="#f6c9c2" stroke="#22313f" stroke-width="1.5"/>
+<circle cx="465" cy="210" r="14" fill="#cfe0f7" stroke="#22313f" stroke-width="1.5"/>
+<circle cx="75" cy="272" r="9" fill="#f6c9c2" stroke="#22313f" stroke-width="1.5"/>
+<circle cx="140" cy="272" r="14" fill="#cfe0f7" stroke="#22313f" stroke-width="1.5"/>
+<circle cx="205" cy="272" r="9" fill="#f6c9c2" stroke="#22313f" stroke-width="1.5"/>
+<circle cx="270" cy="272" r="14" fill="#cfe0f7" stroke="#22313f" stroke-width="1.5"/>
+<circle cx="335" cy="272" r="9" fill="#f6c9c2" stroke="#22313f" stroke-width="1.5"/>
+<circle cx="400" cy="272" r="14" fill="#cfe0f7" stroke="#22313f" stroke-width="1.5"/>
+<circle cx="465" cy="272" r="9" fill="#f6c9c2" stroke="#22313f" stroke-width="1.5"/>
+<circle cx="75" cy="334" r="14" fill="#cfe0f7" stroke="#22313f" stroke-width="1.5"/>
+<circle cx="140" cy="334" r="9" fill="#f6c9c2" stroke="#22313f" stroke-width="1.5"/>
+<circle cx="205" cy="334" r="14" fill="#cfe0f7" stroke="#22313f" stroke-width="1.5"/>
+<circle cx="270" cy="334" r="9" fill="#f6c9c2" stroke="#22313f" stroke-width="1.5"/>
+<circle cx="335" cy="334" r="14" fill="#cfe0f7" stroke="#22313f" stroke-width="1.5"/>
+<circle cx="400" cy="334" r="9" fill="#f6c9c2" stroke="#22313f" stroke-width="1.5"/>
+<circle cx="465" cy="334" r="14" fill="#cfe0f7" stroke="#22313f" stroke-width="1.5"/>
+<line x1="121.59158317262546" y1="117.26412875918915" x2="261.51951903843576" y2="204.70080735766794" stroke="#2f5fc4" stroke-width="3.5"/>
+<polygon points="270.8,210.5 253.4,206.2 259.3,196.8" fill="#2f5fc4"/>
+<line x1="270" y1="210" x2="418.40841682737454" y2="117.26412875918915" stroke="#c2571a" stroke-width="3.5"/>
+<polygon points="427.7,111.4 416.2,125.2 410.3,115.8" fill="#c2571a"/>
+<line x1="121.59158317262546" y1="179.26412875918913" x2="261.51951903843576" y2="266.70080735766794" stroke="#2f5fc4" stroke-width="3.5"/>
+<polygon points="270.8,272.5 253.4,268.2 259.3,258.8" fill="#2f5fc4"/>
+<line x1="270" y1="272" x2="418.40841682737454" y2="179.26412875918913" stroke="#c2571a" stroke-width="3.5"/>
+<polygon points="427.7,173.4 416.2,187.2 410.3,177.8" fill="#c2571a"/>
+<text x="270" y="372" font-size="15" fill="#22313f" text-anchor="middle" font-weight="700">아래층을 다녀온 빛은 길을 조금 더 간다</text>
+<text x="270" y="92" font-size="15" fill="#22313f" text-anchor="middle" font-weight="400">층 사이가 물결과 맞을 때만 환해진다</text>
+<text x="700" y="92" font-size="15" fill="#22313f" text-anchor="middle" font-weight="700">소금 가루에 비추면</text>
+<line x1="560" y1="330" x2="850" y2="330" stroke="#22313f" stroke-width="2"/>
+<line x1="635.4277831213458" y1="330" x2="635.4277831213458" y2="140" stroke="#c0392b" stroke-width="5"/>
+<text x="635.428" y="130" font-size="14" fill="#22313f" text-anchor="middle" font-weight="700">31.7도</text>
+<line x1="724.0114217772386" y1="330" x2="724.0114217772386" y2="225.5" stroke="#c0392b" stroke-width="5"/>
+<text x="724.011" y="215.5" font-size="14" fill="#22313f" text-anchor="middle" font-weight="700">45.5도</text>
+<line x1="795.0860678896894" y1="330" x2="795.0860678896894" y2="301.5" stroke="#c0392b" stroke-width="5"/>
+<text x="795.086" y="291.5" font-size="14" fill="#22313f" text-anchor="middle" font-weight="700">56.5도</text>
+<text x="705" y="354" font-size="14" fill="#51606e" text-anchor="middle" font-weight="400">꺾인 각도</text>
+<text x="700" y="374" font-size="14" fill="#22313f" text-anchor="middle" font-weight="400">각도에서 층 사이를 셈한다</text>
+<text x="450" y="420" font-size="17" fill="#22313f" text-anchor="middle" font-weight="400">엑스선의 물결은 원자의 간격과 비슷해서, 결정이 2장의 격자 노릇을 한다.</text>
+<text x="450" y="448" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">왼쪽은 개념도. 오른쪽의 각도는 구리의 엑스선(0.154nm)으로 직접 계산했고 높이는 어림이다.</text>
+</svg>

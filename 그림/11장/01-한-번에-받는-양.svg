@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 456" width="900" height="456" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">한 번에 받는 방사선의 양</title><desc id="d">치과 0.04, 가슴 엑스선 0.07, 유방 촬영 0.38, 자연 한 해 3, 가슴 CT 4.4밀리시버트</desc>
+<rect width="900" height="456" rx="14" fill="#ffffff"/>
+<text x="450" y="42" font-size="24" fill="#22313f" text-anchor="middle" font-weight="700">한 번에 받는 방사선의 양</text>
+<text x="180" y="114" font-size="17" fill="#22313f" text-anchor="end" font-weight="700">치과 파노라마</text>
+<rect x="200" y="90" width="4.3" height="36" fill="#2e7d4a" opacity="0.85"/>
+<text x="216.273" y="106" font-size="17" fill="#22313f" text-anchor="start" font-weight="700">0.04</text>
+<text x="216.273" y="125" font-size="13" fill="#51606e" text-anchor="start" font-weight="400">자연 방사선 닷새쯤</text>
+<text x="180" y="172" font-size="17" fill="#22313f" text-anchor="end" font-weight="700">가슴 엑스선</text>
+<rect x="200" y="148" width="7.5" height="36" fill="#2e7d4a" opacity="0.85"/>
+<text x="219.477" y="164" font-size="17" fill="#22313f" text-anchor="start" font-weight="700">0.07</text>
+<text x="219.477" y="183" font-size="13" fill="#51606e" text-anchor="start" font-weight="400">자연 방사선 여드레 반</text>
+<text x="180" y="230" font-size="17" fill="#22313f" text-anchor="end" font-weight="700">유방 촬영</text>
+<rect x="200" y="206" width="40.6" height="36" fill="#c98a00" opacity="0.85"/>
+<text x="252.591" y="222" font-size="17" fill="#22313f" text-anchor="start" font-weight="700">0.38</text>
+<text x="252.591" y="241" font-size="13" fill="#51606e" text-anchor="start" font-weight="400">자연 방사선 46일</text>
+<text x="180" y="288" font-size="17" fill="#22313f" text-anchor="end" font-weight="700">자연에서 한 해</text>
+<rect x="200" y="264" width="320.5" height="36" fill="#51606e" opacity="0.85"/>
+<text x="532.455" y="280" font-size="17" fill="#22313f" text-anchor="start" font-weight="700">3</text>
+<text x="532.455" y="299" font-size="13" fill="#51606e" text-anchor="start" font-weight="400">자연 방사선 1년</text>
+<text x="180" y="346" font-size="17" fill="#22313f" text-anchor="end" font-weight="700">가슴 CT</text>
+<rect x="200" y="322" width="470.0" height="36" fill="#c0392b" opacity="0.85"/>
+<text x="682" y="338" font-size="17" fill="#22313f" text-anchor="start" font-weight="700">4.4</text>
+<text x="682" y="357" font-size="13" fill="#51606e" text-anchor="start" font-weight="400">자연 방사선 1년 5개월</text>
+<text x="450" y="408" font-size="16" fill="#22313f" text-anchor="middle" font-weight="400">단위는 밀리시버트(mSv)이다. 같은 엑스선이라도 CT는 가슴 사진의 60배가 넘는다.</text>
+<text x="450" y="436" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">숫자는 질병관리청의 2025년 자료이다. 기계와 사람에 따라 달라진다.</text>
+</svg>

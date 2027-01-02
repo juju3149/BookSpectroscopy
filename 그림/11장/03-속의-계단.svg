@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 476" width="900" height="476" role="img" aria-labelledby="t d" font-family='"Noto Sans KR","Apple SD Gothic Neo","Malgun Gothic","WenQuanYi Zen Hei",sans-serif'>
+<title id="t">겉의 계단과 속의 계단</title><desc id="d">겉의 전자는 보이는 빛을, 속의 전자는 원소마다 정해진 엑스선을 낸다</desc>
+<rect width="900" height="476" rx="14" fill="#ffffff"/>
+<text x="450" y="42" font-size="24" fill="#22313f" text-anchor="middle" font-weight="700">겉의 계단과 속의 계단</text>
+<rect x="30" y="65" width="410" height="330" rx="12" fill="#f4f7f9"/>
+<text x="235" y="96" font-size="18" fill="#22313f" text-anchor="middle" font-weight="700">보이는 빛: 겉의 전자가 옮긴다</text>
+<circle cx="235" cy="222" r="38" fill="none" stroke="#8a97a3" stroke-width="2"/>
+<circle cx="235" cy="222" r="70" fill="none" stroke="#8a97a3" stroke-width="2"/>
+<circle cx="235" cy="222" r="104" fill="none" stroke="#8a97a3" stroke-width="2"/>
+<circle cx="235" cy="222" r="15" fill="#c0392b"/>
+<text x="235" y="228" font-size="14" fill="#fff" text-anchor="middle" font-weight="700">핵</text>
+<circle cx="271.3" cy="233.2" r="6" fill="#2f5fc4"/>
+<circle cx="198.7" cy="210.8" r="6" fill="#2f5fc4"/>
+<circle cx="303.6" cy="235.9" r="6" fill="#2f5fc4"/>
+<circle cx="273.7" cy="280.3" r="6" fill="#2f5fc4"/>
+<circle cx="221.1" cy="290.6" r="6" fill="#2f5fc4"/>
+<circle cx="176.7" cy="260.7" r="6" fill="#2f5fc4"/>
+<circle cx="166.4" cy="208.1" r="6" fill="#2f5fc4"/>
+<circle cx="196.3" cy="163.7" r="6" fill="#2f5fc4"/>
+<circle cx="248.9" cy="153.4" r="6" fill="#2f5fc4"/>
+<circle cx="293.3" cy="183.3" r="6" fill="#2f5fc4"/>
+<circle cx="326.3" cy="271.9" r="6" fill="#2f5fc4"/>
+<circle cx="237.5" cy="326.0" r="6" fill="#2f5fc4"/>
+<circle cx="146.2" cy="276.1" r="6" fill="#2f5fc4"/>
+<circle cx="143.7" cy="172.1" r="6" fill="#2f5fc4"/>
+<circle cx="232.5" cy="118.0" r="6" fill="#2f5fc4"/>
+<circle cx="323.8" cy="167.9" r="6" fill="#2f5fc4"/>
+<line x1="347" y1="262" x2="400" y2="292" stroke="#2e7d4a" stroke-width="4"/>
+<polygon points="411.3,298.4 390.5,294.2 397.0,282.7" fill="#2e7d4a"/>
+<text x="385" y="318" font-size="15" fill="#2e7d4a" text-anchor="middle" font-weight="700">보이는 빛</text>
+<text x="235" y="358" font-size="18" fill="#22313f" text-anchor="middle" font-weight="700">2eV쯤</text>
+<text x="235" y="382" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">이웃 원자에 따라 바뀐다</text>
+<rect x="460" y="65" width="410" height="330" rx="12" fill="#f4f7f9"/>
+<text x="665" y="96" font-size="18" fill="#22313f" text-anchor="middle" font-weight="700">엑스선: 속의 전자가 옮긴다</text>
+<circle cx="665" cy="222" r="38" fill="none" stroke="#8a97a3" stroke-width="2"/>
+<circle cx="665" cy="222" r="70" fill="none" stroke="#8a97a3" stroke-width="2"/>
+<circle cx="665" cy="222" r="104" fill="none" stroke="#8a97a3" stroke-width="2"/>
+<circle cx="665" cy="222" r="15" fill="#c0392b"/>
+<text x="665" y="228" font-size="14" fill="#fff" text-anchor="middle" font-weight="700">핵</text>
+<circle cx="628.7" cy="210.8" r="6" fill="#2f5fc4"/>
+<circle cx="733.6" cy="235.9" r="6" fill="#2f5fc4"/>
+<circle cx="703.7" cy="280.3" r="6" fill="#2f5fc4"/>
+<circle cx="651.1" cy="290.6" r="6" fill="#2f5fc4"/>
+<circle cx="606.7" cy="260.7" r="6" fill="#2f5fc4"/>
+<circle cx="596.4" cy="208.1" r="6" fill="#2f5fc4"/>
+<circle cx="626.3" cy="163.7" r="6" fill="#2f5fc4"/>
+<circle cx="678.9" cy="153.4" r="6" fill="#2f5fc4"/>
+<circle cx="723.3" cy="183.3" r="6" fill="#2f5fc4"/>
+<circle cx="756.3" cy="271.9" r="6" fill="#2f5fc4"/>
+<circle cx="667.5" cy="326.0" r="6" fill="#2f5fc4"/>
+<circle cx="576.2" cy="276.1" r="6" fill="#2f5fc4"/>
+<circle cx="573.7" cy="172.1" r="6" fill="#2f5fc4"/>
+<circle cx="662.5" cy="118.0" r="6" fill="#2f5fc4"/>
+<circle cx="753.8" cy="167.9" r="6" fill="#2f5fc4"/>
+<circle cx="701.3" cy="233.2" r="7" fill="#fff" stroke="#c0392b" stroke-width="2.5"/>
+<line x1="733.6046604488869" y1="233.9068531556543" x2="711.302786586773" y2="231.2297678531309" stroke="#c2571a" stroke-width="4"/>
+<polygon points="700.4,229.9 718.0,226.4 716.7,237.5" fill="#c2571a"/>
+
+<line x1="725" y1="252" x2="815" y2="302" stroke="#7a56c9" stroke-width="4"/>
+<polygon points="826.4,308.3 805.5,304.3 811.9,292.8" fill="#7a56c9"/>
+<text x="787" y="324" font-size="15" fill="#7a56c9" text-anchor="middle" font-weight="700">엑스선</text>
+<text x="537" y="128" font-size="14" fill="#c0392b" text-anchor="middle" font-weight="400">빈자리는 속에</text>
+<text x="665" y="358" font-size="18" fill="#22313f" text-anchor="middle" font-weight="700">구리에서 8,000eV쯤</text>
+<text x="665" y="382" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">이웃이 달라도 거의 그대로다</text>
+<text x="450" y="428" font-size="16" fill="#22313f" text-anchor="middle" font-weight="400">속의 전자를 하나 쫓아내면 바깥 전자가 뛰어들며 엑스선을 낸다. 원소마다 그 색이 정해져 있다.</text>
+<text x="450" y="456" font-size="15" fill="#51606e" text-anchor="middle" font-weight="400">개념도. 전자는 실제로 이런 길을 돌지 않고, 전자의 수도 다르다.</text>
+</svg>
